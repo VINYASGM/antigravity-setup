@@ -10,10 +10,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[fs_2]] - code - .antigravity/scripts/knowledge-injector.js
+- [[fs]] - code - .antigravity/scripts/knowledge-injector.js
 - [[knowledge-injector.js]] - code - .antigravity/scripts/knowledge-injector.js
-- [[main()_3]] - code - .antigravity/scripts/knowledge-injector.js
-- [[path_3]] - code - .antigravity/scripts/knowledge-injector.js
+- [[main()]] - code - .antigravity/scripts/knowledge-injector.js
+- [[path]] - code - .antigravity/scripts/knowledge-injector.js
 
 ## Live Query (requires Dataview plugin)
 

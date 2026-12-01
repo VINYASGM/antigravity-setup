@@ -1,17 +1,18 @@
 ---
-source_file: "tests/test-hooks.js"
+source_file: ".antigravity/scripts/branch-guard.js"
 type: "code"
 community: "Community 0"
-location: "L8"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
   - community/Community_0
 ---
 
-# fs
+# checkGitAdd()
 
 ## Connections
-- [[test-hooks.js]] - `contains` [EXTRACTED]
+- [[branch-guard.js]] - `contains` [EXTRACTED]
+- [[isSensitiveFile()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -12,13 +12,17 @@ tags:
 # open-pr-on-goal.js
 
 ## Connections
-- [[checkGhCli()]] - `contains` [EXTRACTED]
-- [[fs_3]] - `contains` [EXTRACTED]
-- [[getGitBranch()]] - `contains` [EXTRACTED]
-- [[getLatestCommitMessage()]] - `contains` [EXTRACTED]
-- [[hasUnpushedCommits()]] - `contains` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
-- [[path_4]] - `contains` [EXTRACTED]
-- [[{ execSync }_1]] - `contains` [EXTRACTED]
+- [[branch-guard.js]] - `imports_from` [EXTRACTED]
+- [[checkGhCli()]] - `indirect_call` [INFERRED]
+- [[dispatchPr()]] - `contains` [EXTRACTED]
+- [[findTrackedSensitiveFiles()]] - `imports` [EXTRACTED]
+- [[getGitBranch()]] - `indirect_call` [INFERRED]
+- [[getLatestCommitMessage()]] - `indirect_call` [INFERRED]
+- [[hasUnpushedCommits()]] - `indirect_call` [INFERRED]
+- [[isProtectedBranch()]] - `imports` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
+- [[path_6]] - `contains` [EXTRACTED]
+- [[{ execFileSync }_1]] - `contains` [EXTRACTED]
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

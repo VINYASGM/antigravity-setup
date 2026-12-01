@@ -10,7 +10,8 @@ This skill enforces disciplined, risk-mitigated git hygiene for autonomous AI ag
 ## Core Invariants
 1. **Never Commit to Protected Branches**: All work must occur in dedicated feature or bugfix branches (`feature/*`, `fix/*`). Direct commits to `main`, `master`, `production`, or `release/*` are strictly blocked.
 2. **Conventional Commits**: Every commit message must follow the Conventional Commits specification with explicit scope and imperative mood.
-3. **Atomic, Selective Staging**: Never run blind staging (`git add .` or `git add -A`). Stage only the specific files modified as part of the atomic task.
+3. **Atomic, Selective Staging**: Never run blind staging (`git add .` or `git add -A`) and never use `git add -f` on ignored files. Stage only the specific code, architecture, docs, and test files modified as part of the atomic task.
+4. **Never Stage or Push Sensitive/Unwanted Files**: Keep `.env`, `.env.*`, keys/credentials (`*.pem`, `*.key`, `*credentials*.json`), local caches (`.antigravity/.cache/`, `graphify-out/`), scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), generated task lists (`prd.json`), and Obsidian workspace state out of Git. If a file is already tracked, untrack it with `git rm --cached <file>`.
 
 ---
 

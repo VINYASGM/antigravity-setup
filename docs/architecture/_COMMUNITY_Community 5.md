@@ -1,24 +1,28 @@
 ---
 type: community
-cohesion: 0.22
-members: 9
+cohesion: 0.28
+members: 13
 ---
 
 # Community 5
 
-**Cohesion:** 0.22 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.28 - loosely connected
+**Members:** 13 nodes
 
 ## Members
-- [[autoRemediation]] - code - .agents/settings.json
-- [[automatedReviewEngine]] - code - .agents/settings.json
-- [[configPath]] - code - .agents/settings.json
-- [[enabled]] - code - .agents/settings.json
-- [[enforceSurgicalEdits]] - code - .agents/settings.json
-- [[enforceTdd]] - code - .agents/settings.json
-- [[parserScript]] - code - .agents/settings.json
-- [[reviewGate]] - code - .agents/settings.json
-- [[taskPrefix]] - code - .agents/settings.json
+- [[extractCategory()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[extractSeverity()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[fetchGithubPrComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[fs_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[getNextRemediationIndex()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[main()_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parse-coderabbit-review.js]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseJsonComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseMarkdownComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseReviewComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[path_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[updatePrdWithRemediations()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/parse-coderabbit-review.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +30,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_5
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[reviewGate]] - degree 4, connects to 1 community

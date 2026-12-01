@@ -2,10 +2,10 @@
 source_file: ".antigravity/scripts/shell-sandbox.js"
 type: "code"
 community: "Community 9"
-location: "L46"
+location: "L47"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_9
 ---
 
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[evaluateCommand()]] - `calls` [EXTRACTED]
-- [[shell-sandbox.js]] - `contains` [EXTRACTED]
+- [[shell-sandbox.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/INFERRED #community/Community_9

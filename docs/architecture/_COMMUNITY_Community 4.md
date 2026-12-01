@@ -1,30 +1,31 @@
 ---
 type: community
-cohesion: 0.28
-members: 15
+cohesion: 0.26
+members: 16
 ---
 
 # Community 4
 
-**Cohesion:** 0.28 - loosely connected
-**Members:** 15 nodes
+**Cohesion:** 0.26 - loosely connected
+**Members:** 16 nodes
 
 ## Members
 - [[CACHE_DIR]] - code - .antigravity/scripts/lint-enforcer.js
 - [[CACHE_FILE]] - code - .antigravity/scripts/lint-enforcer.js
 - [[ensureCacheDir()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[fs]] - code - .antigravity/scripts/lint-enforcer.js
+- [[fs_1]] - code - .antigravity/scripts/lint-enforcer.js
 - [[handlePostTool()]] - code - .antigravity/scripts/lint-enforcer.js
 - [[handlePreTool()]] - code - .antigravity/scripts/lint-enforcer.js
 - [[handleStop()]] - code - .antigravity/scripts/lint-enforcer.js
 - [[lint-enforcer.js]] - code - .antigravity/scripts/lint-enforcer.js
 - [[loadCache()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[main()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[path]] - code - .antigravity/scripts/lint-enforcer.js
+- [[main()_1]] - code - .antigravity/scripts/lint-enforcer.js
+- [[path_1]] - code - .antigravity/scripts/lint-enforcer.js
 - [[runProjectLinter()]] - code - .antigravity/scripts/lint-enforcer.js
 - [[saveCache()]] - code - .antigravity/scripts/lint-enforcer.js
 - [[validateFileSyntax()]] - code - .antigravity/scripts/lint-enforcer.js
-- [[{ execSync }]] - code - .antigravity/scripts/lint-enforcer.js
+- [[validateTrackedFiles()]] - code - .antigravity/scripts/lint-enforcer.js
+- [[{ execSync, execFileSync }]] - code - .antigravity/scripts/lint-enforcer.js
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/settings.json"
+source_file: ".antigravity/settings.json"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # version
 
 ## Connections
-- [[.agentssettings.json]] - `contains` [EXTRACTED]
+- [[.antigravitysettings.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

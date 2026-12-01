@@ -8,13 +8,13 @@
  * Tags @coderabbitai for automated review.
  */
 
-const { execSync } = require('child_process');
-const fs = require('fs');
+const { execFileSync } = require('child_process');
 const path = require('path');
+const { isProtectedBranch, findTrackedSensitiveFiles } = require('./branch-guard');
 
 function getGitBranch(cwd) {
   try {
-    return execSync('git rev-parse --abbrev-ref HEAD', {
+    return execFileSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], {
       cwd,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
@@ -26,24 +26,25 @@ function getGitBranch(cwd) {
 }
 
 function hasUnpushedCommits(branch, cwd) {
-  try {
-    // Check commits between main and feature branch
-    const log = execSync(`git log main..${branch} --oneline`, {
-      cwd,
-      encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'ignore'],
-      timeout: 3000
-    }).trim();
-    return log.length > 0;
-  } catch {
-    // Fallback: check git status for uncommitted or pending changes
-    return false;
+  for (const baseRef of ['main', 'origin/main']) {
+    try {
+      const log = execFileSync('git', ['log', `${baseRef}..${branch}`, '--oneline'], {
+        cwd,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore'],
+        timeout: 3000
+      }).trim();
+      return log.length > 0;
+    } catch {
+      // Try next base ref
+    }
   }
+  return false;
 }
 
 function getLatestCommitMessage(cwd) {
   try {
-    return execSync('git log -1 --pretty=%B', {
+    return execFileSync('git', ['log', '-1', '--pretty=%B'], {
       cwd,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
@@ -56,7 +57,7 @@ function getLatestCommitMessage(cwd) {
 
 function checkGhCli(cwd) {
   try {
-    const authStatus = execSync('gh auth status', {
+    execFileSync('gh', ['auth', 'status'], {
       cwd,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
@@ -65,6 +66,47 @@ function checkGhCli(cwd) {
     return true;
   } catch {
     return false;
+  }
+}
+
+function dispatchPr(currentBranch, cwd) {
+  const commitMsg = getLatestCommitMessage(cwd);
+  const prTitle = commitMsg.split('\n')[0];
+  const prBody = `## Summary
+Autonomous /goal queue execution completed on branch \`${currentBranch}\`.
+
+### Quality & Safety Checkpoints
+- [x] Antigravity Lifecycle Hooks validated (branch-guard, shell-sandbox, lint-enforcer).
+- [x] Automated unit and integration tests passing.
+- [x] Codebase topology verified.
+
+### Automated Review Trigger
+@coderabbitai full review
+Audit for cyclomatic complexity (>10), security vulnerabilities, and logic bugs.
+`;
+
+  if (!checkGhCli(cwd)) {
+    // Emit diagnostics to stderr so stdout remains pure JSON for the hook contract
+    console.error(`[goal-pr-creator] /goal queue exhausted on '${currentBranch}'. Ready for PR dispatch:`);
+    console.error(`  git push -u origin ${currentBranch}`);
+    console.error(`  gh pr create --base main --title "${prTitle}"`);
+    return;
+  }
+
+  try {
+    execFileSync('git', ['push', '-u', 'origin', currentBranch], {
+      cwd,
+      stdio: ['ignore', 'pipe', 'pipe'],
+      timeout: 30000
+    });
+    execFileSync('gh', ['pr', 'create', '--base', 'main', '--head', currentBranch, '--title', prTitle, '--body', prBody], {
+      cwd,
+      stdio: ['ignore', 'pipe', 'pipe'],
+      timeout: 30000
+    });
+    console.error(`[goal-pr-creator] Successfully dispatched Pull Request for branch '${currentBranch}'.`);
+  } catch (err) {
+    console.error(`[goal-pr-creator] PR dispatch encountered error: ${err.message}`);
   }
 }
 
@@ -79,63 +121,29 @@ function main() {
   process.stdin.on('end', () => {
     try {
       const payload = inputBuffer.trim() ? JSON.parse(inputBuffer) : {};
-      const cwd = path.resolve(__dirname, '..', '..');
+      const workspaceCwd = Array.isArray(payload.workspacePaths) && payload.workspacePaths[0]
+        ? payload.workspacePaths[0]
+        : path.resolve(__dirname, '..', '..');
 
-      // Check if loop terminated cleanly with work queue exhausted
       const isQueueExhausted = payload.fullyIdle === true || payload.terminationReason === 'model_stop';
       if (!isQueueExhausted) {
         process.stdout.write(JSON.stringify({ decision: 'allow' }));
         return;
       }
 
-      const currentBranch = getGitBranch(cwd);
-      if (!currentBranch || currentBranch === 'main' || currentBranch === 'master' || currentBranch === 'HEAD') {
-        // Not on a feature branch, skip auto-PR
+      const currentBranch = getGitBranch(workspaceCwd);
+      if (!currentBranch || currentBranch === 'HEAD' || isProtectedBranch(currentBranch)) {
         process.stdout.write(JSON.stringify({ decision: 'allow' }));
         return;
       }
 
-      // Check if there are commits to push
-      const hasCommits = hasUnpushedCommits(currentBranch, cwd);
-      if (!hasCommits) {
-        process.stdout.write(JSON.stringify({ decision: 'allow' }));
-        return;
-      }
-
-      const commitMsg = getLatestCommitMessage(cwd);
-      const prTitle = `${commitMsg.split('\n')[0]}`;
-      const prBody = `## Summary
-Autonomous /goal queue execution completed on branch \`${currentBranch}\`.
-
-### Quality & Safety Checkpoints
-- [x] Antigravity Lifecycle Hooks validated (branch-guard, shell-sandbox, lint-enforcer).
-- [x] Automated unit and integration tests passing.
-- [x] Codebase topology verified.
-
-### Automated Review Trigger
-@coderabbitai full review
-Audit for cyclomatic complexity (>10), security vulnerabilities, and logic bugs.
-`;
-
-      const isGhReady = checkGhCli(cwd);
-
-      if (isGhReady) {
-        try {
-          execSync(`git push -u origin ${currentBranch}`, { cwd, stdio: ['ignore', 'pipe', 'pipe'], timeout: 30000 });
-          execSync(`gh pr create --base main --head ${currentBranch} --title "${prTitle.replace(/"/g, '\\"')}" --body "${prBody.replace(/"/g, '\\"')}"`, {
-            cwd,
-            stdio: ['ignore', 'pipe', 'pipe'],
-            timeout: 30000
-          });
-          console.log(`[goal-pr-creator] Successfully dispatched Pull Request for branch '${currentBranch}'.`);
-        } catch (err) {
-          console.warn(`[goal-pr-creator] PR dispatch encountered error: ${err.message}`);
+      if (hasUnpushedCommits(currentBranch, workspaceCwd)) {
+        const sensitiveTracked = findTrackedSensitiveFiles(workspaceCwd);
+        if (sensitiveTracked.length > 0) {
+          console.error(`[goal-pr-creator] Skipped auto-PR push: sensitive/ignored files tracked (${sensitiveTracked.join(', ')}). Run: git rm --cached ${sensitiveTracked.join(' ')}`);
+        } else {
+          dispatchPr(currentBranch, workspaceCwd);
         }
-      } else {
-        // Log manual fallback command for developer
-        console.log(`[goal-pr-creator] /goal queue exhausted on '${currentBranch}'. Ready for PR dispatch:`);
-        console.log(`  git push -u origin ${currentBranch}`);
-        console.log(`  gh pr create --base main --title "${prTitle.replace(/"/g, '\\"')}"`);
       }
 
       process.stdout.write(JSON.stringify({ decision: 'allow' }));
@@ -145,4 +153,8 @@ Audit for cyclomatic complexity (>10), security vulnerabilities, and logic bugs.
   });
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { getGitBranch, hasUnpushedCommits, getLatestCommitMessage, checkGhCli };

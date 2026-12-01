@@ -14,9 +14,11 @@ tags:
 ## Connections
 - [[ASK_CONFIRMATION_PATTERNS]] - `contains` [EXTRACTED]
 - [[BLOCKED_COMMAND_PATTERNS]] - `contains` [EXTRACTED]
-- [[evaluateCommand()]] - `contains` [EXTRACTED]
-- [[isPathWithinWorkspace()]] - `contains` [EXTRACTED]
-- [[main()_1]] - `contains` [EXTRACTED]
-- [[path_1]] - `contains` [EXTRACTED]
+- [[evaluateCommand()]] - `indirect_call` [INFERRED]
+- [[isAuthorizedScratchDir()]] - `contains` [EXTRACTED]
+- [[isPathWithinWorkspace()]] - `indirect_call` [INFERRED]
+- [[main()_3]] - `contains` [EXTRACTED]
+- [[os]] - `contains` [EXTRACTED]
+- [[path_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

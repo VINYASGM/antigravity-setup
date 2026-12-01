@@ -13,8 +13,7 @@ tags:
 
 ## Connections
 - [[handlePostTool()]] - `calls` [EXTRACTED]
-- [[handlePreTool()]] - `calls` [EXTRACTED]
-- [[handleStop()]] - `calls` [EXTRACTED]
-- [[lint-enforcer.js]] - `contains` [EXTRACTED]
+- [[lint-enforcer.js]] - `indirect_call` [INFERRED]
+- [[validateTrackedFiles()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

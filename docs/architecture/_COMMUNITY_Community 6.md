@@ -1,24 +1,26 @@
 ---
 type: community
-cohesion: 0.33
-members: 9
+cohesion: 0.18
+members: 11
 ---
 
 # Community 6
 
-**Cohesion:** 0.33 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.18 - loosely connected
+**Members:** 11 nodes
 
 ## Members
-- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
-- [[PROTECTED_REGEX]] - code - .antigravity/scripts/branch-guard.js
-- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
-- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
-- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
-- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
-- [[main()_6]] - code - .antigravity/scripts/branch-guard.js
-- [[path_7]] - code - .antigravity/scripts/branch-guard.js
-- [[{ execSync }_3]] - code - .antigravity/scripts/branch-guard.js
+- [[ADR-0005]] - concept - tests/test-hooks.js
+- [[ADR-0006]] - concept - tests/test-hooks.js
+- [[SCRIPTS_DIR]] - code - tests/test-hooks.js
+- [[WORKSPACE_DIR]] - code - tests/test-hooks.js
+- [[assert()]] - code - tests/test-hooks.js
+- [[fs_4]] - code - tests/test-hooks.js
+- [[path_7]] - code - tests/test-hooks.js
+- [[runHook()]] - code - tests/test-hooks.js
+- [[test-hooks.js]] - code - tests/test-hooks.js
+- [[testTempDir]] - code - tests/test-hooks.js
+- [[{ spawnSync }_1]] - code - tests/test-hooks.js
 
 ## Live Query (requires Dataview plugin)
 

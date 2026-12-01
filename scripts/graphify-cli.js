@@ -23,12 +23,12 @@ function parseArgs(argv) {
 
   for (let i = 2; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === '--output' && i + 1 < argv.length) {
-      options.output = argv[++i];
-    } else if (arg === '--obsidian' && i + 1 < argv.length) {
-      options.obsidian = argv[++i];
-    } else if (arg === '--input' && i + 1 < argv.length) {
-      options.input = argv[++i];
+    if (arg === '--output' || arg === '--obsidian' || arg === '--input') {
+      if (i + 1 >= argv.length) {
+        console.error(`Missing value for flag ${arg}`);
+        process.exit(1);
+      }
+      options[arg.slice(2)] = argv[++i];
     } else if (arg === '--all') {
       options.codeOnly = false;
     }
@@ -61,7 +61,7 @@ function main() {
   console.log('[graphify-bridge] Scanning codebase topology with Graphify...');
 
   // 1. Run Graphify extraction
-  const extractArgs = ['-m', 'graphify', 'extract', options.input];
+  const extractArgs = ['-m', 'graphify', 'extract', options.input, '--out', cwd];
   if (options.codeOnly) {
     extractArgs.push('--code-only');
   }

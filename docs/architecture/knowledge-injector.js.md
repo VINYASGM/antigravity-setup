@@ -12,8 +12,8 @@ tags:
 # knowledge-injector.js
 
 ## Connections
-- [[fs_2]] - `contains` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
-- [[path_3]] - `contains` [EXTRACTED]
+- [[fs]] - `contains` [EXTRACTED]
+- [[main()]] - `contains` [EXTRACTED]
+- [[path]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

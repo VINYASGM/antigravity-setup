@@ -10,15 +10,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[autoRemediation_1]] - code - .antigravity/settings.json
-- [[automatedReviewEngine_1]] - code - .antigravity/settings.json
-- [[configPath_1]] - code - .antigravity/settings.json
-- [[enabled_1]] - code - .antigravity/settings.json
-- [[enforceSurgicalEdits_1]] - code - .antigravity/settings.json
-- [[enforceTdd_1]] - code - .antigravity/settings.json
-- [[parserScript_1]] - code - .antigravity/settings.json
-- [[reviewGate_1]] - code - .antigravity/settings.json
-- [[taskPrefix_1]] - code - .antigravity/settings.json
+- [[autoRemediation]] - code - .agents/settings.json
+- [[automatedReviewEngine]] - code - .agents/settings.json
+- [[configPath]] - code - .agents/settings.json
+- [[enabled]] - code - .agents/settings.json
+- [[enforceSurgicalEdits]] - code - .agents/settings.json
+- [[enforceTdd]] - code - .agents/settings.json
+- [[parserScript]] - code - .agents/settings.json
+- [[reviewGate]] - code - .agents/settings.json
+- [[taskPrefix]] - code - .agents/settings.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,4 +31,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[reviewGate_1]] - degree 4, connects to 1 community
+- [[reviewGate]] - degree 4, connects to 1 community

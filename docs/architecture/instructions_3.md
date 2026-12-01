@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/settings.json"
 type: "code"
-community: "Community 3"
+community: "Community 1"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_1
 ---
 
 # instructions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[goalPolicy_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_1

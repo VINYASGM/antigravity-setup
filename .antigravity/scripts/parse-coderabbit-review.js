@@ -8,81 +8,101 @@
  * outputs or updates prd.json with atomic REMEDIATION-XXX tasks for autonomous remediation.
  * 
  * Usage:
- *   node ./scripts/parse-coderabbit-review.js --input <url-or-file-or-json> [--prd prd.json]
+ *   node .antigravity/scripts/parse-coderabbit-review.js --input <url-or-file-or-json> [--prd prd.json]
  */
 
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 
-function parseReviewComments(inputContent) {
-  const findings = [];
+function extractSeverity(text) {
+  if (/\[CRITICAL\]/i.test(text)) return 'CRITICAL';
+  if (/\[WARNING\]/i.test(text)) return 'WARNING';
+  if (/\[SUGGESTION\]/i.test(text)) return 'SUGGESTION';
+  if (/\bcritical\b/i.test(text)) return 'CRITICAL';
+  return 'WARNING';
+}
 
-  // Try parsing as JSON first (from gh api or CodeRabbit webhook)
+function extractCategory(text, defaultCategory = 'General Code Quality') {
+  if (/cyclomatic\s+complexity|\bcomplexity\b/i.test(text)) return 'Cyclomatic Complexity';
+  if (/security|injection|vulnerability|redos|\btoken\b/i.test(text)) return 'Security Vulnerability';
+  if (/logic\s+bug|race\s+condition|null\s+dereference|\bundefined\b/i.test(text)) return 'Logic Bug';
+  return defaultCategory;
+}
+
+function parseJsonComments(inputContent) {
   try {
     const data = JSON.parse(inputContent);
-    const comments = Array.isArray(data) ? data : (data.comments || [data]);
-
-    for (const c of comments) {
-      const body = c.body || c.comment || '';
-      const filePath = c.path || c.file || 'unknown';
-      const line = c.line || c.original_line || 1;
-
-      // Extract severity
-      let severity = 'WARNING';
-      if (/\[CRITICAL\]/i.test(body) || /critical/i.test(body)) severity = 'CRITICAL';
-      else if (/\[SUGGESTION\]/i.test(body)) severity = 'SUGGESTION';
-
-      // Extract category
-      let category = 'General Code Quality';
-      if (/cyclomatic\s+complexity/i.test(body) || /complexity/i.test(body)) category = 'Cyclomatic Complexity';
-      else if (/security|injection|vulnerability|redos|token/i.test(body)) category = 'Security Vulnerability';
-      else if (/logic\s+bug|race\s+condition|null\s+dereference|undefined/i.test(body)) category = 'Logic Bug';
-
-      findings.push({
-        file: filePath,
-        line,
-        severity,
-        category,
-        body: body.trim()
-      });
+    let comments;
+    if (Array.isArray(data)) {
+      comments = data;
+    } else if (Array.isArray(data.comments) || Array.isArray(data.reviews)) {
+      comments = [...(data.comments || []), ...(data.reviews || [])];
+    } else {
+      comments = [data];
     }
 
-    if (findings.length > 0) return findings;
-  } catch {
-    // Fall through to text/markdown regex parsing
-  }
+    const findings = [];
+    for (const c of comments) {
+      const body = (c.body || c.comment || '').trim();
+      if (!body) continue;
 
-  // Regex parser for markdown reviews (e.g. pasted directly from CodeRabbit UI)
+      findings.push({
+        file: c.path || c.file || 'unknown',
+        line: c.line || c.original_line || 1,
+        severity: extractSeverity(body),
+        category: extractCategory(body),
+        body
+      });
+    }
+    return findings;
+  } catch {
+    return null;
+  }
+}
+
+function parseMarkdownComments(inputContent) {
+  const findings = [];
   const commentBlocks = inputContent.split(/(?=###?\s+|_\*\*File:\*\*|\*\*\[(?:CRITICAL|WARNING|SUGGESTION)\]\*\*)/i);
 
   for (const block of commentBlocks) {
     const trimmed = block.trim();
     if (!trimmed || trimmed.length < 15) continue;
 
-    const fileMatch = trimmed.match(/(?:file:\s*`?|`)([a-zA-Z0-9_\-\.\/\\]+\.[a-zA-Z0-9]+)(?:`|:(\d+))?/i);
-    const filePath = fileMatch ? fileMatch[1] : 'src/codebase';
-    const line = fileMatch && fileMatch[2] ? parseInt(fileMatch[2], 10) : 1;
-
-    let severity = 'WARNING';
-    if (/\[CRITICAL\]/i.test(trimmed)) severity = 'CRITICAL';
-    else if (/\[SUGGESTION\]/i.test(trimmed)) severity = 'SUGGESTION';
-
-    let category = 'Code Quality';
-    if (/cyclomatic\s+complexity/i.test(trimmed)) category = 'Cyclomatic Complexity';
-    else if (/security|vulnerability|injection/i.test(trimmed)) category = 'Security Vulnerability';
-    else if (/logic\s+bug|error/i.test(trimmed)) category = 'Logic Bug';
+    const explicitFileMatch = trimmed.match(/file:\s*`?([a-zA-Z0-9_\-./\\]+\.[a-zA-Z0-9]+)(?::(\d+))?`?/i);
+    const fallbackFileMatch = trimmed.match(/`([a-zA-Z0-9_\-./\\]+\.[a-zA-Z0-9]+)(?::(\d+))?`/i);
+    const fileMatch = explicitFileMatch || fallbackFileMatch;
 
     findings.push({
-      file: filePath,
-      line,
-      severity,
-      category,
+      file: fileMatch ? fileMatch[1] : 'src/codebase',
+      line: fileMatch && fileMatch[2] ? parseInt(fileMatch[2], 10) : 1,
+      severity: extractSeverity(trimmed),
+      category: extractCategory(trimmed, 'Code Quality'),
       body: trimmed
     });
   }
 
   return findings;
+}
+
+function parseReviewComments(inputContent) {
+  const jsonFindings = parseJsonComments(inputContent);
+  if (jsonFindings && jsonFindings.length > 0) {
+    return jsonFindings;
+  }
+  return parseMarkdownComments(inputContent);
+}
+
+function getNextRemediationIndex(tasks) {
+  let maxIndex = 0;
+  for (const t of tasks) {
+    const match = typeof t.id === 'string' && t.id.match(/^REMEDIATION-(\d+)$/);
+    if (match) {
+      const num = parseInt(match[1], 10);
+      if (num > maxIndex) maxIndex = num;
+    }
+  }
+  return maxIndex + 1;
 }
 
 function updatePrdWithRemediations(findings, prdPath) {
@@ -100,13 +120,13 @@ function updatePrdWithRemediations(findings, prdPath) {
   if (fs.existsSync(prdPath)) {
     try {
       prd = JSON.parse(fs.readFileSync(prdPath, 'utf8'));
-      if (!prd.tasks) prd.tasks = [];
+      if (!Array.isArray(prd.tasks)) prd.tasks = [];
     } catch {
       // Use fresh template if corrupted
     }
   }
 
-  let index = 1;
+  let index = getNextRemediationIndex(prd.tasks);
   const newTasks = [];
 
   for (const f of findings) {
@@ -119,7 +139,9 @@ function updatePrdWithRemediations(findings, prdPath) {
       dependsOn: [],
       acceptanceCriteria: [
         `Resolve ${f.category} issue reported at ${f.file}:${f.line}.`,
-        f.category === 'Cyclomatic Complexity' ? 'Refactor function so cyclomatic complexity is reduced below threshold 10.' : 'Write test verifying edge case or security fix.',
+        f.category === 'Cyclomatic Complexity'
+          ? 'Refactor function so cyclomatic complexity is reduced below threshold 10.'
+          : 'Write test verifying edge case or security fix.',
         'Automated test suite exits with code 0.'
       ],
       affectedComponents: [f.file],
@@ -135,23 +157,31 @@ function updatePrdWithRemediations(findings, prdPath) {
 
 function fetchGithubPrComments(urlOrNumber) {
   try {
-    let prNumber = urlOrNumber;
+    let prNumber = String(urlOrNumber).trim();
     let repo = '';
 
-    const urlMatch = urlOrNumber.match(/github\.com\/([^\/]+\/[^\/]+)\/pull\/(\d+)/i);
+    const urlMatch = prNumber.match(/github\.com\/([a-zA-Z0-9._-]+\/[a-zA-Z0-9._-]+)\/pull\/(\d+)/i);
     if (urlMatch) {
       repo = urlMatch[1];
       prNumber = urlMatch[2];
     }
 
-    const repoArg = repo ? `-R ${repo}` : '';
-    const output = execSync(`gh pr view ${prNumber} ${repoArg} --json comments,reviews`, {
+    if (!/^\d+$/.test(prNumber)) {
+      return null;
+    }
+
+    const args = ['pr', 'view', prNumber];
+    if (repo) {
+      args.push('-R', repo);
+    }
+    args.push('--json', 'comments,reviews');
+
+    return execFileSync('gh', args, {
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
       timeout: 15000
     });
-    return output;
-  } catch (err) {
+  } catch {
     return null;
   }
 }
@@ -174,7 +204,6 @@ function main() {
   let content = '';
 
   if (!inputArg) {
-    // Read from stdin if available
     try {
       content = fs.readFileSync(0, 'utf8');
     } catch {
@@ -211,4 +240,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { parseReviewComments, updatePrdWithRemediations };
+module.exports = { parseReviewComments, updatePrdWithRemediations, fetchGithubPrComments };

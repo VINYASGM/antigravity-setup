@@ -65,3 +65,18 @@
 - [x] Expand automated test suite to 28 / 28 passing tests
 - [x] Refresh codebase topology via Graphify (144 AST nodes, 165 edges, 13 communities)
 - [x] Update all governance documents (`PRD.md`, `TRD.md`, `Architecture.md`, `State.md`, `context.md`, `walkthrough.md`)
+
+## Phase 9: Security, Logic & Complexity Remediation [COMPLETED]
+- [x] Harden `branch-guard.js` against global git flags (`-C`, `--no-pager`), force refspecs (`+main`), and quoted command splitting, and reduce cyclomatic complexity <= 10
+- [x] Harden `shell-sandbox.js` against ReDoS backtracking, attached/split deletion flags (`rmdir /s/q`, `rm -f -r /`), PowerShell `irm | iex`, and arbitrary `\temp\` path spoofing
+- [x] Eliminate shell command injection in `lint-enforcer.js` (`execFileSync`), prune deleted tracked files, and add `write_file`/`edit_file` support in `hooks.json`
+- [x] Fix `open-pr-on-goal.js` stdout JSON corruption (`console.error` on stderr), replace `execSync` interpolation with `execFileSync`, and enforce full protected-branch checks
+- [x] Fix `parse-coderabbit-review.js` shell injection (`execFileSync`), `REMEDIATION-XXX` ID collisions, `reviews` array parsing, and `[WARNING]`/`[SUGGESTION]` severity preservation
+- [x] Fix `scripts/graphify-cli.js` `--out <cwd>` extraction target and flag validation
+- [x] Expand test suite (`tests/test-hooks.js`) to 43 / 43 passing and refresh `.antigravity/graph.json` & `docs/architecture/`
+
+## Phase 10: Sensitive & Unwanted File Exclusion Guardrails [COMPLETED]
+- [x] Expand `.gitignore` to exclude `.env`/secrets, keys, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), `prd.json`, temp artifacts, and Obsidian workspace state
+- [x] Update `branch-guard.js` and `open-pr-on-goal.js` to block staging (`git add`/`git add -f`), committing, and pushing sensitive or ignored files (with `git rm --cached` guidance)
+- [x] Update `.agents/skills/git-guardrails/SKILL.md` with sensitive-file and no-force-staging rules
+- [x] Expand automated test suite to 50 / 50 passing and refresh Graphify topology (172 nodes, 229 edges, 13 communities)

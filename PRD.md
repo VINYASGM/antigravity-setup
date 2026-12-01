@@ -3,7 +3,7 @@
 ## Project: Antigravity Workspace Safety Guardrails, Memory Substrate, Behavioral Skills & CodeRabbit Review Gates
 
 ### 1. Overview & Objective
-This project establishes automated lifecycle guardrails, persistent memory substrate, anti-hallucination knowledge injection, a comprehensive 8-skill suite of Matt Pocock behavioral skills, and automated CodeRabbit PR review gates for the agentic development environment within the workspace. By leveraging Antigravity lifecycle hooks (`hooks.json`), Graphify AST extraction, Obsidian Architecture Decision Records (ADRs), Antigravity 2.0 Project Settings, workspace skills (`.agents/skills/`), and CodeRabbit PR review automation, the system automatically enforces:
+This project establishes automated lifecycle guardrails, persistent memory substrate, anti-hallucination knowledge injection, a comprehensive 9-skill suite of behavioral skills (8 core + `coderabbit-remediate`), and automated CodeRabbit PR review gates for the agentic development environment within the workspace. By leveraging Antigravity lifecycle hooks (`hooks.json`), Graphify AST extraction, Obsidian Architecture Decision Records (ADRs), Antigravity 2.0 Project Settings, workspace skills (`.agents/skills/`), and CodeRabbit PR review automation, the system automatically enforces:
 1. **Automated Linting & Code Hygiene**: Guarantees that syntax errors and unformatted/invalid code are detected and resolved before completion or commits.
 2. **Branch Protection (Branch Locking)**: Prevents accidental direct commits, merges, checkouts, or destructive pushes to sensitive branches (e.g., `main`, `master`, `release/*`, `production`).
 3. **Shell Action Sandboxing**: Intercepts shell execution requests to protect the developer machine from destructive system commands, disk modifications, and out-of-boundary directory mutations.
@@ -32,11 +32,12 @@ This project establishes automated lifecycle guardrails, persistent memory subst
 * **FR-1.2**: Intercept `git commit` commands in `PreToolUse`. If tracked files have syntax/lint failures, deny execution with actionable error diagnostics.
 * **FR-1.3**: Intercept agent loop termination (`Stop`). If syntax or lint violations remain unaddressed, instruct the agent loop to continue and fix the issues.
 
-#### FR-2: Sensitive Branch Locking
+#### FR-2: Sensitive Branch Locking & Sensitive-File Exclusion
 * **FR-2.1**: Intercept `run_command` invocations containing Git operations.
 * **FR-2.2**: Inspect target branch names against protected patterns: `main`, `master`, `prod*`, `production*`, `release*`.
 * **FR-2.3**: Deny direct destructive operations (push to protected branches, direct commit on protected branch, deletion or hard reset).
 * **FR-2.4**: Return explicit feedback detailing why the action was blocked and guiding the agent to use a feature branch instead.
+* **FR-2.5**: Exclude `.env`/secrets, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), generated task artifacts (`prd.json`), and Obsidian workspace state via `.gitignore`, and block staging (`git add`), committing (`git commit`), or pushing (`git push` / `open-pr-on-goal.js`) sensitive or unwanted files with `git rm --cached` remediation guidance.
 
 #### FR-3: Shell Action Sandboxing
 * **FR-3.1**: Intercept all `run_command` calls before execution (`PreToolUse`).
@@ -80,8 +81,8 @@ This project establishes automated lifecycle guardrails, persistent memory subst
 ### 5. Success Criteria & Verification
 * [x] Configuration file `.antigravity/hooks.json` conforms to Antigravity hook schema.
 * [x] `docs/adr/` initialized as an Obsidian vault containing ADR-0001 to ADR-0006.
-* [x] Codebase topology extracted into `.antigravity/graph.json` and `docs/architecture/` (144 nodes, 165 edges).
+* [x] Codebase topology extracted into `.antigravity/graph.json` and `docs/architecture/` (172 nodes, 229 edges).
 * [x] Persistent knowledge sources mounted in `.antigravity/settings.json` and `.agents/settings.json`.
-* [x] 8 behavioral skills installed in `.agents/skills/` and registered in `.agents/skills.json`.
+* [x] 9 behavioral skills installed in `.agents/skills/` (8 core + `coderabbit-remediate`) and registered in `.agents/skills.json`.
 * [x] CodeRabbit configured via `.coderabbit.yaml` and `.github/workflows/coderabbit.yml`.
-* [x] Automated PR dispatch on `/goal` exhaustion and review parser (`parse-coderabbit-review.js`) verified via automated test suite (28/28 tests passing).
+* [x] Automated PR dispatch on `/goal` exhaustion and review parser (`parse-coderabbit-review.js`) verified via automated test suite (50/50 tests passing).
