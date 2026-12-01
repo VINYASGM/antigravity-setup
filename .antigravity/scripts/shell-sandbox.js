@@ -44,29 +44,46 @@ const ASK_CONFIRMATION_PATTERNS = [
   { pattern: /\bpip\s+install\s+(?:--user|--break-system-packages)\b/i, description: 'System Python package installation' }
 ];
 
+function isWindowsPath(p) {
+  return /^[a-zA-Z]:[\\/]/.test(p) || p.startsWith('\\\\');
+}
+
+function isSubPath(target, parent, pathImpl, caseInsensitive) {
+  let normTarget = pathImpl.resolve(target);
+  let normParent = pathImpl.resolve(parent);
+  if (caseInsensitive) {
+    normTarget = normTarget.toLowerCase();
+    normParent = normParent.toLowerCase();
+  }
+  const prefix = normParent.endsWith(pathImpl.sep) ? normParent : normParent + pathImpl.sep;
+  return normTarget === normParent || normTarget.startsWith(prefix);
+}
+
 function isPathWithinWorkspace(targetPath, workspacePaths) {
   if (!targetPath || !workspacePaths || !workspacePaths.length) return true;
 
-  const normalizedTarget = path.resolve(targetPath).toLowerCase();
+  const targetIsWin = isWindowsPath(targetPath);
   return workspacePaths.some(ws => {
-    const normalizedWs = path.resolve(ws).toLowerCase();
-    const prefix = normalizedWs.endsWith(path.sep) ? normalizedWs : normalizedWs + path.sep;
-    return normalizedTarget === normalizedWs || normalizedTarget.startsWith(prefix);
+    const wsIsWin = isWindowsPath(ws);
+    if (targetIsWin !== wsIsWin) return false;
+    if (targetIsWin) return isSubPath(targetPath, ws, path.win32, true);
+    return isSubPath(targetPath, ws, path, process.platform === 'win32');
   });
 }
 
 function isAuthorizedScratchDir(cwd) {
-  const normalizedCwd = path.resolve(cwd).toLowerCase();
-  const sysTmp = path.resolve(os.tmpdir()).toLowerCase();
-  const tmpPrefix = sysTmp.endsWith(path.sep) ? sysTmp : sysTmp + path.sep;
+  if (isWindowsPath(cwd) && process.platform !== 'win32') {
+    return false;
+  }
 
-  if (normalizedCwd === sysTmp || normalizedCwd.startsWith(tmpPrefix)) {
+  if (isSubPath(cwd, os.tmpdir(), path, process.platform === 'win32')) {
     return true;
   }
 
+  const slashNormalized = path.resolve(cwd).replace(/\\/g, '/').toLowerCase();
   return (
-    normalizedCwd.includes(`${path.sep}.gemini${path.sep}antigravity${path.sep}brain`) ||
-    normalizedCwd.includes(`${path.sep}antigravity-ide${path.sep}brain`)
+    slashNormalized.includes('/.gemini/antigravity/brain') ||
+    slashNormalized.includes('/antigravity-ide/brain')
   );
 }
 

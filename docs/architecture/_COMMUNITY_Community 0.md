@@ -34,8 +34,8 @@ members: 28
 - [[isForcePushFlag()]] - code - .antigravity/scripts/branch-guard.js
 - [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
 - [[isSensitiveFile()]] - code - .antigravity/scripts/branch-guard.js
-- [[main()_5]] - code - .antigravity/scripts/branch-guard.js
-- [[path_5]] - code - .antigravity/scripts/branch-guard.js
+- [[main()_4]] - code - .antigravity/scripts/branch-guard.js
+- [[path_4]] - code - .antigravity/scripts/branch-guard.js
 - [[splitShellCommands()]] - code - .antigravity/scripts/branch-guard.js
 - [[{ execSync, execFileSync }_1]] - code - .antigravity/scripts/branch-guard.js
 

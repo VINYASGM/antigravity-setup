@@ -79,4 +79,4 @@
 - [x] Expand `.gitignore` to exclude `.env`/secrets, keys, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), `prd.json`, temp artifacts, and Obsidian workspace state
 - [x] Update `branch-guard.js` and `open-pr-on-goal.js` to block staging (`git add`/`git add -f`), committing, and pushing sensitive or ignored files (with `git rm --cached` guidance)
 - [x] Update `.agents/skills/git-guardrails/SKILL.md` with sensitive-file and no-force-staging rules
-- [x] Expand automated test suite to 50 / 50 passing and refresh Graphify topology (172 nodes, 229 edges, 13 communities)
+- [x] Expand automated test suite to 52 / 52 passing (including Linux/POSIX vs Windows path isolation) and refresh Graphify topology (174 nodes, 237 edges, 13 communities)

@@ -12,7 +12,7 @@ tags:
 # getGitBranch()
 
 ## Connections
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_7

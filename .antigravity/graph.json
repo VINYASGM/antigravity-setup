@@ -459,7 +459,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "parse-coderabbit-review.js",
       "id": "antigravity_scripts_parse_coderabbit_review"
     },
@@ -469,7 +469,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "fs",
       "id": "antigravity_scripts_parse_coderabbit_review_fs"
     },
@@ -479,7 +479,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "path",
       "id": "antigravity_scripts_parse_coderabbit_review_path"
     },
@@ -489,7 +489,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "{ execfilesync }",
       "id": "antigravity_scripts_parse_coderabbit_review_execfilesync"
     },
@@ -499,7 +499,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L18",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "extractseverity()",
       "id": "antigravity_scripts_parse_coderabbit_review_extractseverity"
     },
@@ -509,7 +509,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "extractcategory()",
       "id": "antigravity_scripts_parse_coderabbit_review_extractcategory"
     },
@@ -519,7 +519,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L33",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "parsejsoncomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsejsoncomments"
     },
@@ -529,7 +529,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L64",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "parsemarkdowncomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments"
     },
@@ -539,7 +539,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L88",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "parsereviewcomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_parsereviewcomments"
     },
@@ -549,7 +549,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L96",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "getnextremediationindex()",
       "id": "antigravity_scripts_parse_coderabbit_review_getnextremediationindex"
     },
@@ -559,7 +559,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L108",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "updateprdwithremediations()",
       "id": "antigravity_scripts_parse_coderabbit_review_updateprdwithremediations"
     },
@@ -569,7 +569,7 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L158",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "fetchgithubprcomments()",
       "id": "antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments"
     },
@@ -579,99 +579,9 @@
       "source_file": ".antigravity/scripts/parse-coderabbit-review.js",
       "source_location": "L189",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "norm_label": "main()",
       "id": "antigravity_scripts_parse_coderabbit_review_main"
-    },
-    {
-      "label": "shell-sandbox.js",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "shell-sandbox.js",
-      "id": "antigravity_scripts_shell_sandbox"
-    },
-    {
-      "label": "os",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L13",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "os",
-      "id": "antigravity_scripts_shell_sandbox_os"
-    },
-    {
-      "label": "path",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L14",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "path",
-      "id": "antigravity_scripts_shell_sandbox_path"
-    },
-    {
-      "label": "BLOCKED_COMMAND_PATTERNS",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L17",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "blocked_command_patterns",
-      "id": "antigravity_scripts_shell_sandbox_blocked_command_patterns"
-    },
-    {
-      "label": "ASK_CONFIRMATION_PATTERNS",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L41",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "ask_confirmation_patterns",
-      "id": "antigravity_scripts_shell_sandbox_ask_confirmation_patterns"
-    },
-    {
-      "label": "isPathWithinWorkspace()",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L47",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "ispathwithinworkspace()",
-      "id": "antigravity_scripts_shell_sandbox_ispathwithinworkspace"
-    },
-    {
-      "label": "isAuthorizedScratchDir()",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L58",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "isauthorizedscratchdir()",
-      "id": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir"
-    },
-    {
-      "label": "evaluateCommand()",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L73",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "evaluatecommand()",
-      "id": "antigravity_scripts_shell_sandbox_evaluatecommand"
-    },
-    {
-      "label": "main()",
-      "file_type": "code",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L111",
-      "_origin": "ast",
-      "community": 9,
-      "norm_label": "main()",
-      "id": "antigravity_scripts_shell_sandbox_main"
     },
     {
       "label": ".antigravity/settings.json",
@@ -679,7 +589,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": ".antigravity/settings.json",
       "id": "antigravity_settings"
     },
@@ -689,7 +599,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "$schema",
       "id": "antigravity_settings_schema"
     },
@@ -699,7 +609,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "name",
       "id": "antigravity_settings_name"
     },
@@ -709,7 +619,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "version",
       "id": "antigravity_settings_version"
     },
@@ -719,7 +629,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "knowledgesources",
       "id": "antigravity_settings_knowledgesources"
     },
@@ -729,7 +639,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L34",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "planningpolicy",
       "id": "antigravity_settings_planningpolicy"
     },
@@ -739,7 +649,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L35",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "requiregraphtopologyquery",
       "id": "antigravity_settings_planningpolicy_requiregraphtopologyquery"
     },
@@ -749,7 +659,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L36",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "disallowhallucinateddependencies",
       "id": "antigravity_settings_planningpolicy_disallowhallucinateddependencies"
     },
@@ -759,7 +669,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L37",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "primarycontextsource",
       "id": "antigravity_settings_planningpolicy_primarycontextsource"
     },
@@ -769,7 +679,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L38",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "secondarycontextsource",
       "id": "antigravity_settings_planningpolicy_secondarycontextsource"
     },
@@ -779,7 +689,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L39",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "instructions",
       "id": "antigravity_settings_planningpolicy_instructions"
     },
@@ -789,7 +699,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L41",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "goalpolicy",
       "id": "antigravity_settings_goalpolicy"
     },
@@ -799,7 +709,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "openpronexhaustion",
       "id": "antigravity_settings_goalpolicy_openpronexhaustion"
     },
@@ -809,7 +719,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "basebranch",
       "id": "antigravity_settings_goalpolicy_basebranch"
     },
@@ -819,7 +729,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L44",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "automatedreviewer",
       "id": "antigravity_settings_goalpolicy_automatedreviewer"
     },
@@ -829,7 +739,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 1,
+      "community": 5,
       "norm_label": "instructions",
       "id": "antigravity_settings_goalpolicy_instructions"
     },
@@ -839,7 +749,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L47",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "reviewgate",
       "id": "antigravity_settings_reviewgate"
     },
@@ -849,7 +759,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L48",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "automatedreviewengine",
       "id": "antigravity_settings_reviewgate_automatedreviewengine"
     },
@@ -859,7 +769,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L49",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "configpath",
       "id": "antigravity_settings_reviewgate_configpath"
     },
@@ -869,7 +779,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L50",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "autoremediation",
       "id": "antigravity_settings_reviewgate_autoremediation"
     },
@@ -879,7 +789,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L51",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "enabled",
       "id": "antigravity_settings_autoremediation_enabled"
     },
@@ -889,7 +799,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L52",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "parserscript",
       "id": "antigravity_settings_autoremediation_parserscript"
     },
@@ -899,7 +809,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L53",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "taskprefix",
       "id": "antigravity_settings_autoremediation_taskprefix"
     },
@@ -909,7 +819,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L54",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "enforcetdd",
       "id": "antigravity_settings_autoremediation_enforcetdd"
     },
@@ -919,7 +829,7 @@
       "source_file": ".antigravity/settings.json",
       "source_location": "L55",
       "_origin": "ast",
-      "community": 1,
+      "community": 9,
       "norm_label": "enforcesurgicaledits",
       "id": "antigravity_settings_autoremediation_enforcesurgicaledits"
     },
@@ -1239,9 +1149,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard",
       "community": 0,
-      "norm_label": "branch-guard.js"
+      "norm_label": "branch-guard.js",
+      "id": "antigravity_scripts_branch_guard"
     },
     {
       "label": "{ execSync, execFileSync }",
@@ -1249,9 +1159,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_execsync_execfilesync",
       "community": 0,
-      "norm_label": "{ execsync, execfilesync }"
+      "norm_label": "{ execsync, execfilesync }",
+      "id": "antigravity_scripts_branch_guard_execsync_execfilesync"
     },
     {
       "label": "path",
@@ -1259,9 +1169,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_path",
       "community": 0,
-      "norm_label": "path"
+      "norm_label": "path",
+      "id": "antigravity_scripts_branch_guard_path"
     },
     {
       "label": "PROTECTED_BRANCHES",
@@ -1269,9 +1179,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_protected_branches",
       "community": 0,
-      "norm_label": "protected_branches"
+      "norm_label": "protected_branches",
+      "id": "antigravity_scripts_branch_guard_protected_branches"
     },
     {
       "label": "GIT_GLOBAL_VALUE_FLAGS",
@@ -1279,9 +1189,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_git_global_value_flags",
       "community": 0,
-      "norm_label": "git_global_value_flags"
+      "norm_label": "git_global_value_flags",
+      "id": "antigravity_scripts_branch_guard_git_global_value_flags"
     },
     {
       "label": "SAFE_ENV_TEMPLATES",
@@ -1289,9 +1199,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_safe_env_templates",
       "community": 0,
-      "norm_label": "safe_env_templates"
+      "norm_label": "safe_env_templates",
+      "id": "antigravity_scripts_branch_guard_safe_env_templates"
     },
     {
       "label": "SENSITIVE_PATH_PATTERNS",
@@ -1299,9 +1209,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_sensitive_path_patterns",
       "community": 0,
-      "norm_label": "sensitive_path_patterns"
+      "norm_label": "sensitive_path_patterns",
+      "id": "antigravity_scripts_branch_guard_sensitive_path_patterns"
     },
     {
       "label": "isProtectedBranch()",
@@ -1309,9 +1219,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L37",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_isprotectedbranch",
       "community": 0,
-      "norm_label": "isprotectedbranch()"
+      "norm_label": "isprotectedbranch()",
+      "id": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "label": "isSensitiveFile()",
@@ -1319,9 +1229,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L47",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_issensitivefile",
       "community": 0,
-      "norm_label": "issensitivefile()"
+      "norm_label": "issensitivefile()",
+      "id": "antigravity_scripts_branch_guard_issensitivefile"
     },
     {
       "label": "findSensitiveFiles()",
@@ -1329,9 +1239,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L58",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_findsensitivefiles",
       "community": 0,
-      "norm_label": "findsensitivefiles()"
+      "norm_label": "findsensitivefiles()",
+      "id": "antigravity_scripts_branch_guard_findsensitivefiles"
     },
     {
       "label": "getGitFileList()",
@@ -1339,9 +1249,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L62",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_getgitfilelist",
       "community": 0,
-      "norm_label": "getgitfilelist()"
+      "norm_label": "getgitfilelist()",
+      "id": "antigravity_scripts_branch_guard_getgitfilelist"
     },
     {
       "label": "findTrackedSensitiveFiles()",
@@ -1349,9 +1259,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L76",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
       "community": 0,
-      "norm_label": "findtrackedsensitivefiles()"
+      "norm_label": "findtrackedsensitivefiles()",
+      "id": "antigravity_scripts_branch_guard_findtrackedsensitivefiles"
     },
     {
       "label": "getCurrentGitBranch()",
@@ -1359,9 +1269,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L80",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_getcurrentgitbranch",
       "community": 0,
-      "norm_label": "getcurrentgitbranch()"
+      "norm_label": "getcurrentgitbranch()",
+      "id": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
     {
       "label": "hasAnyCommits()",
@@ -1369,9 +1279,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L93",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_hasanycommits",
       "community": 0,
-      "norm_label": "hasanycommits()"
+      "norm_label": "hasanycommits()",
+      "id": "antigravity_scripts_branch_guard_hasanycommits"
     },
     {
       "label": "getDelimiterLength()",
@@ -1379,9 +1289,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L106",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_getdelimiterlength",
       "community": 0,
-      "norm_label": "getdelimiterlength()"
+      "norm_label": "getdelimiterlength()",
+      "id": "antigravity_scripts_branch_guard_getdelimiterlength"
     },
     {
       "label": "splitShellCommands()",
@@ -1389,9 +1299,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L117",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_splitshellcommands",
       "community": 0,
-      "norm_label": "splitshellcommands()"
+      "norm_label": "splitshellcommands()",
+      "id": "antigravity_scripts_branch_guard_splitshellcommands"
     },
     {
       "label": "extractGitInvocation()",
@@ -1399,9 +1309,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L149",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_extractgitinvocation",
       "community": 0,
-      "norm_label": "extractgitinvocation()"
+      "norm_label": "extractgitinvocation()",
+      "id": "antigravity_scripts_branch_guard_extractgitinvocation"
     },
     {
       "label": "checkPushRefspec()",
@@ -1409,9 +1319,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L177",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkpushrefspec",
       "community": 0,
-      "norm_label": "checkpushrefspec()"
+      "norm_label": "checkpushrefspec()",
+      "id": "antigravity_scripts_branch_guard_checkpushrefspec"
     },
     {
       "label": "isForcePushFlag()",
@@ -1419,9 +1329,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L196",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_isforcepushflag",
       "community": 0,
-      "norm_label": "isforcepushflag()"
+      "norm_label": "isforcepushflag()",
+      "id": "antigravity_scripts_branch_guard_isforcepushflag"
     },
     {
       "label": "checkPushDelete()",
@@ -1429,9 +1339,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkpushdelete",
       "community": 0,
-      "norm_label": "checkpushdelete()"
+      "norm_label": "checkpushdelete()",
+      "id": "antigravity_scripts_branch_guard_checkpushdelete"
     },
     {
       "label": "checkGitPush()",
@@ -1439,9 +1349,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L209",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkgitpush",
       "community": 0,
-      "norm_label": "checkgitpush()"
+      "norm_label": "checkgitpush()",
+      "id": "antigravity_scripts_branch_guard_checkgitpush"
     },
     {
       "label": "checkGitAdd()",
@@ -1449,9 +1359,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L252",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkgitadd",
       "community": 0,
-      "norm_label": "checkgitadd()"
+      "norm_label": "checkgitadd()",
+      "id": "antigravity_scripts_branch_guard_checkgitadd"
     },
     {
       "label": "checkGitBranch()",
@@ -1459,9 +1369,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L271",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkgitbranch",
       "community": 0,
-      "norm_label": "checkgitbranch()"
+      "norm_label": "checkgitbranch()",
+      "id": "antigravity_scripts_branch_guard_checkgitbranch"
     },
     {
       "label": "checkGitCommit()",
@@ -1469,9 +1379,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L284",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkgitcommit",
       "community": 0,
-      "norm_label": "checkgitcommit()"
+      "norm_label": "checkgitcommit()",
+      "id": "antigravity_scripts_branch_guard_checkgitcommit"
     },
     {
       "label": "checkGitReset()",
@@ -1479,9 +1389,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L306",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_checkgitreset",
       "community": 0,
-      "norm_label": "checkgitreset()"
+      "norm_label": "checkgitreset()",
+      "id": "antigravity_scripts_branch_guard_checkgitreset"
     },
     {
       "label": "ACTION_CHECKERS",
@@ -1489,9 +1399,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L318",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_action_checkers",
       "community": 0,
-      "norm_label": "action_checkers"
+      "norm_label": "action_checkers",
+      "id": "antigravity_scripts_branch_guard_action_checkers"
     },
     {
       "label": "inspectCommand()",
@@ -1499,9 +1409,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L327",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_inspectcommand",
       "community": 0,
-      "norm_label": "inspectcommand()"
+      "norm_label": "inspectcommand()",
+      "id": "antigravity_scripts_branch_guard_inspectcommand"
     },
     {
       "label": "main()",
@@ -1509,9 +1419,9 @@
       "source_file": ".antigravity/scripts/branch-guard.js",
       "source_location": "L350",
       "_origin": "ast",
-      "id": "antigravity_scripts_branch_guard_main",
       "community": 0,
-      "norm_label": "main()"
+      "norm_label": "main()",
+      "id": "antigravity_scripts_branch_guard_main"
     },
     {
       "label": "open-pr-on-goal.js",
@@ -1519,9 +1429,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal",
       "community": 7,
-      "norm_label": "open-pr-on-goal.js"
+      "norm_label": "open-pr-on-goal.js",
+      "id": "antigravity_scripts_open_pr_on_goal"
     },
     {
       "label": "{ execFileSync }",
@@ -1529,9 +1439,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_execfilesync",
       "community": 7,
-      "norm_label": "{ execfilesync }"
+      "norm_label": "{ execfilesync }",
+      "id": "antigravity_scripts_open_pr_on_goal_execfilesync"
     },
     {
       "label": "path",
@@ -1539,9 +1449,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_path",
       "community": 7,
-      "norm_label": "path"
+      "norm_label": "path",
+      "id": "antigravity_scripts_open_pr_on_goal_path"
     },
     {
       "label": "{ isProtectedBranch, findTrackedSensitiveFiles }",
@@ -1549,9 +1459,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles",
       "community": 7,
-      "norm_label": "{ isprotectedbranch, findtrackedsensitivefiles }"
+      "norm_label": "{ isprotectedbranch, findtrackedsensitivefiles }",
+      "id": "antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles"
     },
     {
       "label": "getGitBranch()",
@@ -1559,9 +1469,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_getgitbranch",
       "community": 7,
-      "norm_label": "getgitbranch()"
+      "norm_label": "getgitbranch()",
+      "id": "antigravity_scripts_open_pr_on_goal_getgitbranch"
     },
     {
       "label": "hasUnpushedCommits()",
@@ -1569,9 +1479,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L28",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits",
       "community": 7,
-      "norm_label": "hasunpushedcommits()"
+      "norm_label": "hasunpushedcommits()",
+      "id": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits"
     },
     {
       "label": "getLatestCommitMessage()",
@@ -1579,9 +1489,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage",
       "community": 7,
-      "norm_label": "getlatestcommitmessage()"
+      "norm_label": "getlatestcommitmessage()",
+      "id": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage"
     },
     {
       "label": "checkGhCli()",
@@ -1589,9 +1499,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L58",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_checkghcli",
       "community": 7,
-      "norm_label": "checkghcli()"
+      "norm_label": "checkghcli()",
+      "id": "antigravity_scripts_open_pr_on_goal_checkghcli"
     },
     {
       "label": "dispatchPr()",
@@ -1599,9 +1509,9 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L72",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_dispatchpr",
       "community": 7,
-      "norm_label": "dispatchpr()"
+      "norm_label": "dispatchpr()",
+      "id": "antigravity_scripts_open_pr_on_goal_dispatchpr"
     },
     {
       "label": "main()",
@@ -1609,8 +1519,118 @@
       "source_file": ".antigravity/scripts/open-pr-on-goal.js",
       "source_location": "L113",
       "_origin": "ast",
-      "id": "antigravity_scripts_open_pr_on_goal_main",
       "community": 7,
+      "norm_label": "main()",
+      "id": "antigravity_scripts_open_pr_on_goal_main"
+    },
+    {
+      "label": "shell-sandbox.js",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox",
+      "community": 1,
+      "norm_label": "shell-sandbox.js"
+    },
+    {
+      "label": "os",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_os",
+      "community": 1,
+      "norm_label": "os"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_path",
+      "community": 1,
+      "norm_label": "path"
+    },
+    {
+      "label": "BLOCKED_COMMAND_PATTERNS",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "community": 1,
+      "norm_label": "blocked_command_patterns"
+    },
+    {
+      "label": "ASK_CONFIRMATION_PATTERNS",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "community": 1,
+      "norm_label": "ask_confirmation_patterns"
+    },
+    {
+      "label": "isWindowsPath()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_iswindowspath",
+      "community": 1,
+      "norm_label": "iswindowspath()"
+    },
+    {
+      "label": "isSubPath()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_issubpath",
+      "community": 1,
+      "norm_label": "issubpath()"
+    },
+    {
+      "label": "isPathWithinWorkspace()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L62",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "community": 1,
+      "norm_label": "ispathwithinworkspace()"
+    },
+    {
+      "label": "isAuthorizedScratchDir()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L74",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "community": 1,
+      "norm_label": "isauthorizedscratchdir()"
+    },
+    {
+      "label": "evaluateCommand()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L90",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_evaluatecommand",
+      "community": 1,
+      "norm_label": "evaluatecommand()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "antigravity_scripts_shell_sandbox_main",
+      "community": 1,
       "norm_label": "main()"
     },
     {
@@ -1620,7 +1640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_hooks",
-      "community": 6,
+      "community": 1,
       "norm_label": "test-hooks.js"
     },
     {
@@ -1630,7 +1650,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_test_hooks_spawnsync",
-      "community": 6,
+      "community": 1,
       "norm_label": "{ spawnsync }"
     },
     {
@@ -1640,7 +1660,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_test_hooks_path",
-      "community": 6,
+      "community": 1,
       "norm_label": "path"
     },
     {
@@ -1650,7 +1670,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_test_hooks_fs",
-      "community": 6,
+      "community": 1,
       "norm_label": "fs"
     },
     {
@@ -1660,7 +1680,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_test_hooks_scripts_dir",
-      "community": 6,
+      "community": 1,
       "norm_label": "scripts_dir"
     },
     {
@@ -1670,7 +1690,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tests_test_hooks_workspace_dir",
-      "community": 6,
+      "community": 1,
       "norm_label": "workspace_dir"
     },
     {
@@ -1680,7 +1700,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "tests_test_hooks_runhook",
-      "community": 6,
+      "community": 1,
       "norm_label": "runhook()"
     },
     {
@@ -1690,37 +1710,37 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "tests_test_hooks_assert",
-      "community": 6,
+      "community": 1,
       "norm_label": "assert()"
     },
     {
       "label": "testTempDir",
       "file_type": "code",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L380",
+      "source_location": "L397",
       "_origin": "ast",
       "id": "tests_test_hooks_testtempdir",
-      "community": 6,
+      "community": 1,
       "norm_label": "testtempdir"
     },
     {
       "label": "ADR-0005",
       "file_type": "concept",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L573",
+      "source_location": "L590",
       "_origin": "ast",
       "id": "docref_adr_0005",
-      "community": 6,
+      "community": 1,
       "norm_label": "adr-0005"
     },
     {
       "label": "ADR-0006",
       "file_type": "concept",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L694",
+      "source_location": "L711",
       "_origin": "ast",
       "id": "docref_adr_0006",
-      "community": 6,
+      "community": 1,
       "norm_label": "adr-0006"
     }
   ],
@@ -2639,132 +2659,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L41",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_ask_confirmation_patterns"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L17",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_blocked_command_patterns"
-    },
-    {
-      "relation": "indirect_call",
-      "confidence": "INFERRED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L154",
-      "weight": 1.0,
-      "_origin": "ast",
-      "context": "collection",
-      "confidence_score": 0.5,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_evaluatecommand"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L58",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir"
-    },
-    {
-      "relation": "indirect_call",
-      "confidence": "INFERRED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L154",
-      "weight": 1.0,
-      "_origin": "ast",
-      "context": "collection",
-      "confidence_score": 0.5,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_ispathwithinworkspace"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L111",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_main"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_os"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox",
-      "target": "antigravity_scripts_shell_sandbox_path"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L80",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox_evaluatecommand",
-      "target": "antigravity_scripts_shell_sandbox_ispathwithinworkspace"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L80",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox_evaluatecommand",
-      "target": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": ".antigravity/scripts/shell-sandbox.js",
-      "source_location": "L138",
-      "weight": 1.0,
-      "_origin": "ast",
-      "confidence_score": 1.0,
-      "source": "antigravity_scripts_shell_sandbox_main",
-      "target": "antigravity_scripts_shell_sandbox_evaluatecommand"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": ".antigravity/settings.json",
       "source_location": "L41",
       "weight": 1.0,
@@ -3369,9 +3263,9 @@
       "source_location": "L318",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_action_checkers",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_action_checkers"
     },
     {
       "relation": "contains",
@@ -3380,9 +3274,9 @@
       "source_location": "L252",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkgitadd",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkgitadd"
     },
     {
       "relation": "contains",
@@ -3391,9 +3285,9 @@
       "source_location": "L271",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkgitbranch"
     },
     {
       "relation": "contains",
@@ -3402,9 +3296,9 @@
       "source_location": "L284",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkgitcommit",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkgitcommit"
     },
     {
       "relation": "contains",
@@ -3413,9 +3307,9 @@
       "source_location": "L209",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkgitpush",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkgitpush"
     },
     {
       "relation": "contains",
@@ -3424,9 +3318,9 @@
       "source_location": "L306",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkgitreset",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkgitreset"
     },
     {
       "relation": "contains",
@@ -3435,9 +3329,9 @@
       "source_location": "L200",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkpushdelete",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkpushdelete"
     },
     {
       "relation": "contains",
@@ -3446,9 +3340,9 @@
       "source_location": "L177",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_checkpushrefspec",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkpushrefspec"
     },
     {
       "relation": "contains",
@@ -3457,9 +3351,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_execsync_execfilesync",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_execsync_execfilesync"
     },
     {
       "relation": "contains",
@@ -3468,9 +3362,9 @@
       "source_location": "L149",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_extractgitinvocation",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_extractgitinvocation"
     },
     {
       "relation": "indirect_call",
@@ -3480,9 +3374,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_findsensitivefiles",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_findsensitivefiles"
     },
     {
       "relation": "indirect_call",
@@ -3492,9 +3386,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles"
     },
     {
       "relation": "contains",
@@ -3503,9 +3397,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
     {
       "relation": "contains",
@@ -3514,9 +3408,9 @@
       "source_location": "L106",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_getdelimiterlength",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getdelimiterlength"
     },
     {
       "relation": "contains",
@@ -3525,9 +3419,9 @@
       "source_location": "L62",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_getgitfilelist",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getgitfilelist"
     },
     {
       "relation": "contains",
@@ -3536,9 +3430,9 @@
       "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_git_global_value_flags",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_git_global_value_flags"
     },
     {
       "relation": "contains",
@@ -3547,9 +3441,9 @@
       "source_location": "L93",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_hasanycommits",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_hasanycommits"
     },
     {
       "relation": "indirect_call",
@@ -3559,9 +3453,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_inspectcommand",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_inspectcommand"
     },
     {
       "relation": "contains",
@@ -3570,9 +3464,9 @@
       "source_location": "L196",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_isforcepushflag",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isforcepushflag"
     },
     {
       "relation": "indirect_call",
@@ -3582,9 +3476,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "indirect_call",
@@ -3594,9 +3488,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_issensitivefile",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_issensitivefile"
     },
     {
       "relation": "contains",
@@ -3605,9 +3499,9 @@
       "source_location": "L350",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_main",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_main"
     },
     {
       "relation": "contains",
@@ -3616,9 +3510,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_path",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_path"
     },
     {
       "relation": "contains",
@@ -3627,9 +3521,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_protected_branches",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_protected_branches"
     },
     {
       "relation": "contains",
@@ -3638,9 +3532,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_safe_env_templates",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_safe_env_templates"
     },
     {
       "relation": "contains",
@@ -3649,9 +3543,9 @@
       "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_sensitive_path_patterns",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_sensitive_path_patterns"
     },
     {
       "relation": "indirect_call",
@@ -3661,9 +3555,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard",
-      "target": "antigravity_scripts_branch_guard_splitshellcommands",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_splitshellcommands"
     },
     {
       "relation": "imports_from",
@@ -3673,9 +3567,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_branch_guard",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard"
     },
     {
       "relation": "references",
@@ -3733,9 +3627,9 @@
       "source_location": "L277",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitbranch",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3745,9 +3639,9 @@
       "source_location": "L287",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitcommit",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3757,9 +3651,9 @@
       "source_location": "L232",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3769,9 +3663,9 @@
       "source_location": "L309",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitreset",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3781,9 +3675,9 @@
       "source_location": "L203",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkpushdelete",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3793,9 +3687,9 @@
       "source_location": "L181",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkpushrefspec",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "imports",
@@ -3805,9 +3699,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_branch_guard_isprotectedbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isprotectedbranch"
     },
     {
       "relation": "calls",
@@ -3829,9 +3723,9 @@
       "source_location": "L260",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitadd",
-      "target": "antigravity_scripts_branch_guard_issensitivefile",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_issensitivefile"
     },
     {
       "relation": "indirect_call",
@@ -3841,9 +3735,9 @@
       "source_location": "L59",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_branch_guard_findsensitivefiles",
-      "target": "antigravity_scripts_branch_guard_issensitivefile",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_branch_guard_issensitivefile"
     },
     {
       "relation": "calls",
@@ -3853,9 +3747,9 @@
       "source_location": "L295",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitcommit",
-      "target": "antigravity_scripts_branch_guard_findsensitivefiles",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_findsensitivefiles"
     },
     {
       "relation": "calls",
@@ -3865,9 +3759,9 @@
       "source_location": "L77",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
-      "target": "antigravity_scripts_branch_guard_findsensitivefiles",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_findsensitivefiles"
     },
     {
       "relation": "calls",
@@ -3877,9 +3771,9 @@
       "source_location": "L295",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitcommit",
-      "target": "antigravity_scripts_branch_guard_getgitfilelist",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getgitfilelist"
     },
     {
       "relation": "calls",
@@ -3889,9 +3783,9 @@
       "source_location": "L77",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
-      "target": "antigravity_scripts_branch_guard_getgitfilelist",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getgitfilelist"
     },
     {
       "relation": "calls",
@@ -3901,9 +3795,9 @@
       "source_location": "L241",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles"
     },
     {
       "relation": "imports",
@@ -3913,9 +3807,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_findtrackedsensitivefiles"
     },
     {
       "relation": "calls",
@@ -3937,9 +3831,9 @@
       "source_location": "L286",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitcommit",
-      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
     {
       "relation": "calls",
@@ -3949,9 +3843,9 @@
       "source_location": "L231",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
     {
       "relation": "calls",
@@ -3961,9 +3855,9 @@
       "source_location": "L308",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitreset",
-      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getcurrentgitbranch"
     },
     {
       "relation": "calls",
@@ -3973,9 +3867,9 @@
       "source_location": "L285",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitcommit",
-      "target": "antigravity_scripts_branch_guard_hasanycommits",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_hasanycommits"
     },
     {
       "relation": "calls",
@@ -3985,9 +3879,9 @@
       "source_location": "L133",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_splitshellcommands",
-      "target": "antigravity_scripts_branch_guard_getdelimiterlength",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_getdelimiterlength"
     },
     {
       "relation": "calls",
@@ -3997,9 +3891,9 @@
       "source_location": "L332",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_inspectcommand",
-      "target": "antigravity_scripts_branch_guard_splitshellcommands",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_splitshellcommands"
     },
     {
       "relation": "calls",
@@ -4009,9 +3903,9 @@
       "source_location": "L337",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_inspectcommand",
-      "target": "antigravity_scripts_branch_guard_extractgitinvocation",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_extractgitinvocation"
     },
     {
       "relation": "calls",
@@ -4021,9 +3915,9 @@
       "source_location": "L223",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_checkpushrefspec",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkpushrefspec"
     },
     {
       "relation": "calls",
@@ -4033,9 +3927,9 @@
       "source_location": "L214",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_isforcepushflag",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_isforcepushflag"
     },
     {
       "relation": "calls",
@@ -4045,9 +3939,9 @@
       "source_location": "L227",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_checkgitpush",
-      "target": "antigravity_scripts_branch_guard_checkpushdelete",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_checkpushdelete"
     },
     {
       "relation": "calls",
@@ -4057,9 +3951,9 @@
       "source_location": "L375",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_branch_guard_main",
-      "target": "antigravity_scripts_branch_guard_inspectcommand",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_branch_guard_inspectcommand"
     },
     {
       "relation": "indirect_call",
@@ -4069,9 +3963,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_checkghcli",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_open_pr_on_goal_checkghcli"
     },
     {
       "relation": "contains",
@@ -4080,9 +3974,9 @@
       "source_location": "L72",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_dispatchpr",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_dispatchpr"
     },
     {
       "relation": "contains",
@@ -4091,9 +3985,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_execfilesync",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_execfilesync"
     },
     {
       "relation": "indirect_call",
@@ -4103,9 +3997,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_getgitbranch",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_open_pr_on_goal_getgitbranch"
     },
     {
       "relation": "indirect_call",
@@ -4115,9 +4009,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage"
     },
     {
       "relation": "indirect_call",
@@ -4127,9 +4021,9 @@
       "weight": 1.0,
       "_origin": "ast",
       "context": "collection",
+      "confidence_score": 0.5,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits",
-      "confidence_score": 0.5
+      "target": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits"
     },
     {
       "relation": "contains",
@@ -4138,9 +4032,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles"
     },
     {
       "relation": "contains",
@@ -4149,9 +4043,9 @@
       "source_location": "L113",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_main",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_main"
     },
     {
       "relation": "contains",
@@ -4160,9 +4054,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal",
-      "target": "antigravity_scripts_open_pr_on_goal_path",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_path"
     },
     {
       "relation": "calls",
@@ -4172,9 +4066,9 @@
       "source_location": "L134",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal_main",
-      "target": "antigravity_scripts_open_pr_on_goal_getgitbranch",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_getgitbranch"
     },
     {
       "relation": "calls",
@@ -4184,9 +4078,9 @@
       "source_location": "L140",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal_main",
-      "target": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_hasunpushedcommits"
     },
     {
       "relation": "calls",
@@ -4196,9 +4090,9 @@
       "source_location": "L73",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal_dispatchpr",
-      "target": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_getlatestcommitmessage"
     },
     {
       "relation": "calls",
@@ -4208,9 +4102,9 @@
       "source_location": "L88",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal_dispatchpr",
-      "target": "antigravity_scripts_open_pr_on_goal_checkghcli",
-      "confidence_score": 1.0
+      "target": "antigravity_scripts_open_pr_on_goal_checkghcli"
     },
     {
       "relation": "calls",
@@ -4220,15 +4114,235 @@
       "source_location": "L145",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "antigravity_scripts_open_pr_on_goal_main",
-      "target": "antigravity_scripts_open_pr_on_goal_dispatchpr",
+      "target": "antigravity_scripts_open_pr_on_goal_dispatchpr"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "confidence": "INFERRED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L171",
+      "weight": 1.0,
+      "_origin": "ast",
+      "context": "collection",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_evaluatecommand",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "confidence": "INFERRED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L171",
+      "weight": 1.0,
+      "_origin": "ast",
+      "context": "collection",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_issubpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_iswindowspath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_os",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox",
+      "target": "antigravity_scripts_shell_sandbox_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test-hooks.js",
+      "source_location": "L387",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_test_hooks",
+      "target": "antigravity_scripts_shell_sandbox",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L75",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "target": "antigravity_scripts_shell_sandbox_iswindowspath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "target": "antigravity_scripts_shell_sandbox_iswindowspath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "target": "antigravity_scripts_shell_sandbox_issubpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "target": "antigravity_scripts_shell_sandbox_issubpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_evaluatecommand",
+      "target": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test-hooks.js",
+      "source_location": "L387",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_test_hooks",
+      "target": "antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_evaluatecommand",
+      "target": "antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": ".antigravity/scripts/shell-sandbox.js",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "antigravity_scripts_shell_sandbox_main",
+      "target": "antigravity_scripts_shell_sandbox_evaluatecommand",
       "confidence_score": 1.0
     },
     {
       "relation": "cites",
       "confidence": "EXTRACTED",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L573",
+      "source_location": "L590",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_test_hooks",
@@ -4239,7 +4353,7 @@
       "relation": "cites",
       "confidence": "EXTRACTED",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L694",
+      "source_location": "L711",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_test_hooks",
@@ -4316,7 +4430,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/test-hooks.js",
-      "source_location": "L380",
+      "source_location": "L397",
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_test_hooks",

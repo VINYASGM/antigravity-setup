@@ -20,8 +20,8 @@ tags:
 - [[getLatestCommitMessage()]] - `indirect_call` [INFERRED]
 - [[hasUnpushedCommits()]] - `indirect_call` [INFERRED]
 - [[isProtectedBranch()]] - `imports` [EXTRACTED]
-- [[main()_6]] - `contains` [EXTRACTED]
-- [[path_6]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
+- [[path_5]] - `contains` [EXTRACTED]
 - [[{ execFileSync }_1]] - `contains` [EXTRACTED]
 - [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/settings.json"
 type: "code"
-community: "Community 1"
+community: "Community 9"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_9
 ---
 
 # enabled
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[autoRemediation_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_9

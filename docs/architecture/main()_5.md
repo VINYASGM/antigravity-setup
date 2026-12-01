@@ -1,18 +1,22 @@
 ---
-source_file: ".antigravity/scripts/branch-guard.js"
+source_file: ".antigravity/scripts/open-pr-on-goal.js"
 type: "code"
-community: "Community 0"
-location: "L350"
+community: "Community 7"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_7
 ---
 
 # main()
 
 ## Connections
-- [[branch-guard.js]] - `contains` [EXTRACTED]
-- [[inspectCommand()]] - `calls` [EXTRACTED]
+- [[dispatchPr()]] - `calls` [EXTRACTED]
+- [[findTrackedSensitiveFiles()]] - `calls` [EXTRACTED]
+- [[getGitBranch()]] - `calls` [EXTRACTED]
+- [[hasUnpushedCommits()]] - `calls` [EXTRACTED]
+- [[isProtectedBranch()]] - `calls` [EXTRACTED]
+- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_7

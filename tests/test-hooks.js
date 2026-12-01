@@ -363,7 +363,7 @@ console.log('\n--- 2. Testing shell-sandbox.js ---');
   assert(res3.decision === 'deny', 'Blocks PowerShell irm | iex execution', res3);
 }
 
-// 12c. Block arbitrary C:\Windows\Temp directory outside workspace
+// 12c. Block arbitrary C:\Windows\Temp and parent directory outside workspace
 {
   const res = runHook('shell-sandbox.js', [], {
     workspacePaths: [WORKSPACE_DIR],
@@ -373,6 +373,23 @@ console.log('\n--- 2. Testing shell-sandbox.js ---');
     }
   });
   assert(res.decision === 'deny', 'Blocks C:\\Windows\\Temp\\evil outside workspace', res);
+
+  const parentDir = path.resolve(WORKSPACE_DIR, '..');
+  const resParent = runHook('shell-sandbox.js', [], {
+    workspacePaths: [WORKSPACE_DIR],
+    toolCall: {
+      name: 'run_command',
+      args: { CommandLine: 'ls', Cwd: parentDir }
+    }
+  });
+  assert(resParent.decision === 'deny', 'Blocks parent directory outside workspace on any OS', resParent);
+
+  const { isPathWithinWorkspace } = require('../.antigravity/scripts/shell-sandbox.js');
+  assert(
+    isPathWithinWorkspace('C:\\Windows\\System32', ['/home/runner/work/repo']) === false &&
+    isPathWithinWorkspace('C:\\Windows\\Temp\\evil', ['/home/runner/work/repo']) === false,
+    'Rejects Windows paths against POSIX workspace roots'
+  );
 }
 
 console.log('\n--- 3. Testing lint-enforcer.js ---');

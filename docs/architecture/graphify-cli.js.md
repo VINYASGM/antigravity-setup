@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[fs_3]] - `contains` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[parseArgs()]] - `contains` [EXTRACTED]
-- [[path_4]] - `contains` [EXTRACTED]
+- [[path_3]] - `contains` [EXTRACTED]
 - [[runPython()]] - `contains` [EXTRACTED]
 - [[{ spawnSync }]] - `contains` [EXTRACTED]
 

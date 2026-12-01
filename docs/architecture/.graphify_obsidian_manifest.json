@@ -107,6 +107,8 @@
     "isPathWithinWorkspace().md",
     "isProtectedBranch().md",
     "isSensitiveFile().md",
+    "isSubPath().md",
+    "isWindowsPath().md",
     "keywords.md",
     "knowledge-injector.js.md",
     "knowledgeSources.md",

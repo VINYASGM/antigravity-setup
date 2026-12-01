@@ -1,22 +1,18 @@
 ---
-source_file: ".antigravity/scripts/open-pr-on-goal.js"
+source_file: ".antigravity/scripts/shell-sandbox.js"
 type: "code"
-community: "Community 7"
-location: "L113"
+community: "Community 1"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_1
 ---
 
 # main()
 
 ## Connections
-- [[dispatchPr()]] - `calls` [EXTRACTED]
-- [[findTrackedSensitiveFiles()]] - `calls` [EXTRACTED]
-- [[getGitBranch()]] - `calls` [EXTRACTED]
-- [[hasUnpushedCommits()]] - `calls` [EXTRACTED]
-- [[isProtectedBranch()]] - `calls` [EXTRACTED]
-- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
+- [[evaluateCommand()]] - `calls` [EXTRACTED]
+- [[shell-sandbox.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_1

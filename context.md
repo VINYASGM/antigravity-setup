@@ -53,8 +53,8 @@ Located in [.agents/skills/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/st
 - **Obsidian ADR Vault**: [docs/adr/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/adr/)
   - Configured as an Obsidian vault via `.obsidian/app.json`.
   - Maintains `README.md` index and individual ADR markdown documents (ADR-0001 to ADR-0006).
-- **Codebase Graph Topology**: [.antigravity/graph.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/graph.json) (172 AST nodes, 229 edges, 13 communities).
-- **Obsidian Architecture Notes**: [docs/architecture/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/architecture/) (185 notes + `graph.canvas`).
+- **Codebase Graph Topology**: [.antigravity/graph.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/graph.json) (174 AST nodes, 237 edges, 13 communities).
+- **Obsidian Architecture Notes**: [docs/architecture/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/architecture/) (187 notes + `graph.canvas`).
 - **CLI Bridge**: [scripts/graphify-cli.js](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/scripts/graphify-cli.js) and [package.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/package.json).
 
 ### 5. Lifecycle Safety Guardrails

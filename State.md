@@ -32,8 +32,8 @@
   - [.antigravity/scripts/parse-coderabbit-review.js](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/scripts/parse-coderabbit-review.js): Converts PR review findings into atomic `prd.json` tasks.
 - **Memory Substrate**:
   - Obsidian ADR Vault: [docs/adr/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/adr/) with `.obsidian/` configuration, `README.md`, and ADRs (ADR-0001 to ADR-0006).
-  - Codebase Topology: [.antigravity/graph.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/graph.json) containing 172 AST nodes, 229 dependency edges, and 13 communities.
-  - Obsidian Architecture Notes: [docs/architecture/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/architecture/) (185 markdown notes + `graph.canvas`).
+  - Codebase Topology: [.antigravity/graph.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/graph.json) containing 174 AST nodes, 237 dependency edges, and 13 communities.
+  - Obsidian Architecture Notes: [docs/architecture/](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/docs/architecture/) (187 markdown notes + `graph.canvas`).
   - CLI Bridge: [scripts/graphify-cli.js](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/scripts/graphify-cli.js) and [package.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/package.json).
 - **Antigravity Knowledge Injection**:
   - Project Settings: [.antigravity/settings.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.antigravity/settings.json) & [.agents/settings.json](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.agents/settings.json).
@@ -41,6 +41,6 @@
   - Rules: [.agents/rules/knowledge-substrate.md](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/.agents/rules/knowledge-substrate.md) and [GEMINI.md](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/start/GEMINI.md).
   - IDE Knowledge Item: Mounted at `<appDataDir>\knowledge\start-codebase-topology\metadata.json`.
 - **Verification**:
-  - Automated test suite: 50 / 50 passing (100% pass rate).
+  - Automated test suite: 52 / 52 passing (100% pass rate).
   - Git repository initialized and baseline commit created on `main`.
   - PreInvocation knowledge injection verified active in real-time execution loop.

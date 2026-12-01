@@ -81,8 +81,8 @@ This project establishes automated lifecycle guardrails, persistent memory subst
 ### 5. Success Criteria & Verification
 * [x] Configuration file `.antigravity/hooks.json` conforms to Antigravity hook schema.
 * [x] `docs/adr/` initialized as an Obsidian vault containing ADR-0001 to ADR-0006.
-* [x] Codebase topology extracted into `.antigravity/graph.json` and `docs/architecture/` (172 nodes, 229 edges).
+* [x] Codebase topology extracted into `.antigravity/graph.json` and `docs/architecture/` (174 nodes, 237 edges).
 * [x] Persistent knowledge sources mounted in `.antigravity/settings.json` and `.agents/settings.json`.
 * [x] 9 behavioral skills installed in `.agents/skills/` (8 core + `coderabbit-remediate`) and registered in `.agents/skills.json`.
 * [x] CodeRabbit configured via `.coderabbit.yaml` and `.github/workflows/coderabbit.yml`.
-* [x] Automated PR dispatch on `/goal` exhaustion and review parser (`parse-coderabbit-review.js`) verified via automated test suite (50/50 tests passing).
+* [x] Automated PR dispatch on `/goal` exhaustion and review parser (`parse-coderabbit-review.js`) verified via automated test suite (52/52 tests passing).

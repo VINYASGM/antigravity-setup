@@ -1,12 +1,12 @@
 ---
 source_file: "tests/test-hooks.js"
 type: "code"
-community: "Community 6"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_1
 ---
 
 # test-hooks.js
@@ -18,9 +18,11 @@ tags:
 - [[WORKSPACE_DIR]] - `contains` [EXTRACTED]
 - [[assert()]] - `contains` [EXTRACTED]
 - [[fs_4]] - `contains` [EXTRACTED]
+- [[isPathWithinWorkspace()]] - `imports` [EXTRACTED]
 - [[path_7]] - `contains` [EXTRACTED]
 - [[runHook()]] - `contains` [EXTRACTED]
+- [[shell-sandbox.js]] - `imports_from` [EXTRACTED]
 - [[testTempDir]] - `contains` [EXTRACTED]
 - [[{ spawnSync }_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_1

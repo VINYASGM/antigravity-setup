@@ -15,9 +15,9 @@ members: 10
 - [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[main()_6]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[main()_5]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[path_6]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path_5]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[{ execFileSync }_1]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
@@ -33,4 +33,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[open-pr-on-goal.js]] - degree 12, connects to 1 community
-- [[main()_6]] - degree 6, connects to 1 community
+- [[main()_5]] - degree 6, connects to 1 community

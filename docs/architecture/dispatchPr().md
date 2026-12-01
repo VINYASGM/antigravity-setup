@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[checkGhCli()]] - `calls` [EXTRACTED]
 - [[getLatestCommitMessage()]] - `calls` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

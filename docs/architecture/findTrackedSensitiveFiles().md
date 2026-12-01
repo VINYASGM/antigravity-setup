@@ -16,7 +16,7 @@ tags:
 - [[checkGitPush()]] - `calls` [EXTRACTED]
 - [[findSensitiveFiles()]] - `calls` [EXTRACTED]
 - [[getGitFileList()]] - `calls` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

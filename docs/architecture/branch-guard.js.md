@@ -35,9 +35,9 @@ tags:
 - [[isForcePushFlag()]] - `contains` [EXTRACTED]
 - [[isProtectedBranch()]] - `indirect_call` [INFERRED]
 - [[isSensitiveFile()]] - `indirect_call` [INFERRED]
-- [[main()_5]] - `contains` [EXTRACTED]
+- [[main()_4]] - `contains` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `imports_from` [EXTRACTED]
-- [[path_5]] - `contains` [EXTRACTED]
+- [[path_4]] - `contains` [EXTRACTED]
 - [[splitShellCommands()]] - `indirect_call` [INFERRED]
 - [[{ execSync, execFileSync }_1]] - `contains` [EXTRACTED]
 

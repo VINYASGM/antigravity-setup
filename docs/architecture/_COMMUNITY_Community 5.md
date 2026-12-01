@@ -1,28 +1,31 @@
 ---
 type: community
-cohesion: 0.28
-members: 13
+cohesion: 0.12
+members: 16
 ---
 
 # Community 5
 
-**Cohesion:** 0.28 - loosely connected
-**Members:** 13 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 16 nodes
 
 ## Members
-- [[extractCategory()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[extractSeverity()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fetchGithubPrComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[fs_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[getNextRemediationIndex()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[main()_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parse-coderabbit-review.js]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseJsonComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseMarkdownComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[parseReviewComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[path_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[updatePrdWithRemediations()]] - code - .antigravity/scripts/parse-coderabbit-review.js
-- [[{ execFileSync }]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[$schema_1]] - code - .antigravity/settings.json
+- [[.antigravitysettings.json]] - code - .antigravity/settings.json
+- [[automatedReviewer_1]] - code - .antigravity/settings.json
+- [[baseBranch_1]] - code - .antigravity/settings.json
+- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
+- [[goalPolicy_1]] - code - .antigravity/settings.json
+- [[instructions_3]] - code - .antigravity/settings.json
+- [[instructions_2]] - code - .antigravity/settings.json
+- [[knowledgeSources_1]] - code - .antigravity/settings.json
+- [[name_1]] - code - .antigravity/settings.json
+- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
+- [[planningPolicy_1]] - code - .antigravity/settings.json
+- [[primaryContextSource_1]] - code - .antigravity/settings.json
+- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
+- [[secondaryContextSource_1]] - code - .antigravity/settings.json
+- [[version_1]] - code - .antigravity/settings.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +33,9 @@ members: 13
 TABLE source_file, type FROM #community/Community_5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 9]]
+
+## Top bridge nodes
+- [[.antigravitysettings.json]] - degree 7, connects to 1 community
