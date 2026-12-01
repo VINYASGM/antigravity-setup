@@ -9,7 +9,7 @@ tags:
   - community/Community_4
 ---
 
-# { execSync }
+# { execSync, execFileSync }
 
 ## Connections
 - [[lint-enforcer.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/settings.json"
 type: "code"
-community: "Community 5"
+community: "Community 8"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_8
 ---
 
 # autoRemediation
@@ -19,4 +19,4 @@ tags:
 - [[reviewGate]] - `contains` [EXTRACTED]
 - [[taskPrefix]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,24 +1,31 @@
 ---
 type: community
-cohesion: 0.22
-members: 9
+cohesion: 0.12
+members: 16
 ---
 
 # Community 5
 
-**Cohesion:** 0.22 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 16 nodes
 
 ## Members
-- [[autoRemediation]] - code - .agents/settings.json
-- [[automatedReviewEngine]] - code - .agents/settings.json
-- [[configPath]] - code - .agents/settings.json
-- [[enabled]] - code - .agents/settings.json
-- [[enforceSurgicalEdits]] - code - .agents/settings.json
-- [[enforceTdd]] - code - .agents/settings.json
-- [[parserScript]] - code - .agents/settings.json
-- [[reviewGate]] - code - .agents/settings.json
-- [[taskPrefix]] - code - .agents/settings.json
+- [[$schema_1]] - code - .antigravity/settings.json
+- [[.antigravitysettings.json]] - code - .antigravity/settings.json
+- [[automatedReviewer_1]] - code - .antigravity/settings.json
+- [[baseBranch_1]] - code - .antigravity/settings.json
+- [[disallowHallucinatedDependencies_1]] - code - .antigravity/settings.json
+- [[goalPolicy_1]] - code - .antigravity/settings.json
+- [[instructions_3]] - code - .antigravity/settings.json
+- [[instructions_2]] - code - .antigravity/settings.json
+- [[knowledgeSources_1]] - code - .antigravity/settings.json
+- [[name_1]] - code - .antigravity/settings.json
+- [[openPrOnExhaustion_1]] - code - .antigravity/settings.json
+- [[planningPolicy_1]] - code - .antigravity/settings.json
+- [[primaryContextSource_1]] - code - .antigravity/settings.json
+- [[requireGraphTopologyQuery_1]] - code - .antigravity/settings.json
+- [[secondaryContextSource_1]] - code - .antigravity/settings.json
+- [[version_1]] - code - .antigravity/settings.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[reviewGate]] - degree 4, connects to 1 community
+- [[.antigravitysettings.json]] - degree 7, connects to 1 community

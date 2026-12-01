@@ -1,17 +1,17 @@
 ---
-source_file: "package.json"
+source_file: ".agents/settings.json"
 type: "code"
-community: "Community 1"
-location: "L3"
+community: "Community 3"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # version
 
 ## Connections
-- [[package.json]] - `contains` [EXTRACTED]
+- [[.agentssettings.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

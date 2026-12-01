@@ -12,10 +12,10 @@ tags:
 # graphify-cli.js
 
 ## Connections
-- [[fs_1]] - `contains` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[fs_3]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[parseArgs()]] - `contains` [EXTRACTED]
-- [[path_2]] - `contains` [EXTRACTED]
+- [[path_3]] - `contains` [EXTRACTED]
 - [[runPython()]] - `contains` [EXTRACTED]
 - [[{ spawnSync }]] - `contains` [EXTRACTED]
 

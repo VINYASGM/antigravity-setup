@@ -5,14 +5,14 @@ community: "Community 7"
 location: "L15"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_7
 ---
 
 # getGitBranch()
 
 ## Connections
-- [[main()_4]] - `calls` [EXTRACTED]
-- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
+- [[open-pr-on-goal.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/INFERRED #community/Community_7

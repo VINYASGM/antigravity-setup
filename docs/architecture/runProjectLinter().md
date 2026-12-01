@@ -2,7 +2,7 @@
 source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
 community: "Community 4"
-location: "L84"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED

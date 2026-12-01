@@ -47,7 +47,7 @@ Antigravity executes hook handlers synchronously as subprocesses via `cmd /c` on
 
 | Hook Name | Event | Matcher | Handler Command | Timeout |
 | :--- | :--- | :--- | :--- | :--- |
-| `lint-enforcer` | `PostToolUse` | `write_to_file\|replace_file_content\|multi_replace_file_content` | `node ./scripts/lint-enforcer.js post-tool` | 20s |
+| `lint-enforcer` | `PostToolUse` | `write_to_file\|replace_file_content\|multi_replace_file_content\|write_file\|edit_file` | `node ./scripts/lint-enforcer.js post-tool` | 20s |
 | `lint-enforcer` | `PreToolUse` | `run_command` | `node ./scripts/lint-enforcer.js pre-tool` | 20s |
 | `lint-enforcer` | `Stop` | N/A (flat) | `node ./scripts/lint-enforcer.js stop` | 30s |
 | `branch-guard` | `PreToolUse` | `run_command` | `node ./scripts/branch-guard.js` | 15s |

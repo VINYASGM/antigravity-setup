@@ -1,31 +1,32 @@
 ---
 type: community
 cohesion: 0.12
-members: 16
+members: 17
 ---
 
 # Community 2
 
 **Cohesion:** 0.12 - loosely connected
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[$schema]] - code - .agents/settings.json
-- [[.agentssettings.json]] - code - .agents/settings.json
-- [[automatedReviewer]] - code - .agents/settings.json
-- [[baseBranch]] - code - .agents/settings.json
-- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
-- [[goalPolicy]] - code - .agents/settings.json
-- [[instructions_1]] - code - .agents/settings.json
-- [[instructions]] - code - .agents/settings.json
-- [[knowledgeSources]] - code - .agents/settings.json
-- [[name_1]] - code - .agents/settings.json
-- [[openPrOnExhaustion]] - code - .agents/settings.json
-- [[planningPolicy]] - code - .agents/settings.json
-- [[primaryContextSource]] - code - .agents/settings.json
-- [[requireGraphTopologyQuery]] - code - .agents/settings.json
-- [[secondaryContextSource]] - code - .agents/settings.json
-- [[version_1]] - code - .agents/settings.json
+- [[antigravity]] - concept - package.json
+- [[author]] - code - package.json
+- [[bin]] - code - package.json
+- [[description]] - code - package.json
+- [[graphify]] - code - package.json
+- [[graphify_1]] - code - package.json
+- [[graphify_2]] - concept - package.json
+- [[guardrails]] - concept - package.json
+- [[keywords]] - code - package.json
+- [[license]] - code - package.json
+- [[main]] - code - package.json
+- [[name_2]] - code - package.json
+- [[obsidian]] - concept - package.json
+- [[package.json]] - code - package.json
+- [[scripts]] - code - package.json
+- [[test]] - code - package.json
+- [[version_2]] - code - package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +34,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_2
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-
-## Top bridge nodes
-- [[.agentssettings.json]] - degree 7, connects to 1 community

@@ -10,6 +10,7 @@
  * - Prompts for confirmation on system-wide package changes.
  */
 
+const os = require('os');
 const path = require('path');
 
 // Patterns strictly prohibited from running autonomously
@@ -19,11 +20,11 @@ const BLOCKED_COMMAND_PATTERNS = [
   { pattern: /\bdiskpart\b/i, description: 'Low-level disk partitioner' },
   { pattern: /\bbcdedit\b/i, description: 'Boot configuration data editor' },
 
-  // Dangerous recursive deletions targeting system/root drives
-  { pattern: /\b(?:rmdir|rd)\s+(?:\/[sqSQ]\s+)+[a-zA-Z]:\\?$/i, description: 'Recursive wipe of drive root' },
-  { pattern: /\b(?:rmdir|rd)\s+(?:\/[sqSQ]\s+)+.*(?:windows|system32|program\s+files)/i, description: 'System directory deletion' },
-  { pattern: /\bdel\s+(?:\/[sfqSFQ]\s+)+[a-zA-Z]:\\(?:\*|\*\.\*)?$/i, description: 'Recursive wipe of drive root files' },
-  { pattern: /\brm\s+-[a-zA-Z]*r[a-zA-Z]*f?\s+([\/~]|[a-zA-Z]:[\\\/]|\$HOME)/i, description: 'Recursive deletion of root or home directory' },
+  // Dangerous recursive deletions targeting system/root drives (bounded to avoid ReDoS)
+  { pattern: /\b(?:rmdir|rd)\b[^;|&]*\/[sqSQ][^;|&]*\s+[a-zA-Z]:\\?$/i, description: 'Recursive wipe of drive root' },
+  { pattern: /\b(?:rmdir|rd)\b[^;|&]*\/[sqSQ][^;|&]*(?:\\|\/|\b)(?:windows|system32|program\s+files)\b/i, description: 'System directory deletion' },
+  { pattern: /\bdel\b[^;|&]*\/[sfqSFQ][^;|&]*\s+[a-zA-Z]:\\(?:\*|\*\.\*)?$/i, description: 'Recursive wipe of drive root files' },
+  { pattern: /\brm\b[^;|&]*(?:-[a-zA-Z]*r|--recursive)[^;|&]*\s+(?:[\/~]|[a-zA-Z]:[\\\/]?|\$HOME)(?:\s|$|[;|&*])/i, description: 'Recursive deletion of root or home directory' },
 
   // Windows Registry modification/destruction
   { pattern: /\breg\s+(?:delete|add)\s+hk(?:lm|cu|cr|u|cc)/i, description: 'Windows Registry alteration' },
@@ -32,8 +33,8 @@ const BLOCKED_COMMAND_PATTERNS = [
   { pattern: /\brunas\s+\/user:(?:administrator|admin|system)/i, description: 'Administrative privilege escalation' },
 
   // Obfuscated or piped execution
-  { pattern: /\bpowershell(?:\.exe)?\s+.*-(?:enc|encodedcommand)\b/i, description: 'Encoded PowerShell command' },
-  { pattern: /\b(?:curl|wget|iwr|Invoke-WebRequest)\b.*\|\s*(?:iex|Invoke-Expression|bash|sh|cmd(?:\.exe)?)\b/i, description: 'Unchecked network-to-shell pipe execution' }
+  { pattern: /\bpowershell(?:\.exe)?\b[^;|&]*-(?:enc|encodedcommand)\b/i, description: 'Encoded PowerShell command' },
+  { pattern: /\b(?:curl|wget|iwr|irm|Invoke-WebRequest|Invoke-RestMethod)\b[^|]*\|\s*(?:iex|Invoke-Expression|bash|sh|pwsh|powershell(?:\.exe)?|cmd(?:\.exe)?)\b/i, description: 'Unchecked network-to-shell pipe execution' }
 ];
 
 // Patterns that require explicit interactive user confirmation
@@ -43,14 +44,47 @@ const ASK_CONFIRMATION_PATTERNS = [
   { pattern: /\bpip\s+install\s+(?:--user|--break-system-packages)\b/i, description: 'System Python package installation' }
 ];
 
+function isWindowsPath(p) {
+  return /^[a-zA-Z]:[\\/]/.test(p) || p.startsWith('\\\\');
+}
+
+function isSubPath(target, parent, pathImpl, caseInsensitive) {
+  let normTarget = pathImpl.resolve(target);
+  let normParent = pathImpl.resolve(parent);
+  if (caseInsensitive) {
+    normTarget = normTarget.toLowerCase();
+    normParent = normParent.toLowerCase();
+  }
+  const prefix = normParent.endsWith(pathImpl.sep) ? normParent : normParent + pathImpl.sep;
+  return normTarget === normParent || normTarget.startsWith(prefix);
+}
+
 function isPathWithinWorkspace(targetPath, workspacePaths) {
   if (!targetPath || !workspacePaths || !workspacePaths.length) return true;
 
-  const normalizedTarget = path.resolve(targetPath).toLowerCase();
+  const targetIsWin = isWindowsPath(targetPath);
   return workspacePaths.some(ws => {
-    const normalizedWs = path.resolve(ws).toLowerCase();
-    return normalizedTarget === normalizedWs || normalizedTarget.startsWith(normalizedWs + path.sep);
+    const wsIsWin = isWindowsPath(ws);
+    if (targetIsWin !== wsIsWin) return false;
+    if (targetIsWin) return isSubPath(targetPath, ws, path.win32, true);
+    return isSubPath(targetPath, ws, path, process.platform === 'win32');
   });
+}
+
+function isAuthorizedScratchDir(cwd) {
+  if (isWindowsPath(cwd) && process.platform !== 'win32') {
+    return false;
+  }
+
+  if (isSubPath(cwd, os.tmpdir(), path, process.platform === 'win32')) {
+    return true;
+  }
+
+  const slashNormalized = path.resolve(cwd).replace(/\\/g, '/').toLowerCase();
+  return (
+    slashNormalized.includes('/.gemini/antigravity/brain') ||
+    slashNormalized.includes('/antigravity-ide/brain')
+  );
 }
 
 function evaluateCommand(commandLine, cwd, workspacePaths) {
@@ -60,16 +94,11 @@ function evaluateCommand(commandLine, cwd, workspacePaths) {
 
   // 1. Check workspace containment
   if (cwd && workspacePaths && workspacePaths.length > 0) {
-    if (!isPathWithinWorkspace(cwd, workspacePaths)) {
-      // Allow temp/scratch dirs inside user profile if designated
-      const normalizedCwd = path.resolve(cwd).toLowerCase();
-      const isTempOrScratch = normalizedCwd.includes('antigravity-ide\\brain') || normalizedCwd.includes('\\temp\\');
-      if (!isTempOrScratch) {
-        return {
-          decision: 'deny',
-          reason: `Working directory '${cwd}' is outside the authorized project workspace boundary.`
-        };
-      }
+    if (!isPathWithinWorkspace(cwd, workspacePaths) && !isAuthorizedScratchDir(cwd)) {
+      return {
+        decision: 'deny',
+        reason: `Working directory '${cwd}' is outside the authorized project workspace boundary.`
+      };
     }
   }
 
@@ -135,4 +164,8 @@ function main() {
   });
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { isPathWithinWorkspace, evaluateCommand };

@@ -11,7 +11,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execSync, execFileSync } = require('child_process');
 
 const CACHE_DIR = path.resolve(__dirname, '..', '.cache');
 const CACHE_FILE = path.join(CACHE_DIR, 'modified_files.json');
@@ -64,10 +64,10 @@ function validateFileSyntax(filePath) {
     }
   }
 
-  // 2. JavaScript / Node script validation
+  // 2. JavaScript / Node script validation (execFileSync avoids shell interpolation)
   if (ext === '.js' || ext === '.mjs' || ext === '.cjs') {
     try {
-      execSync(`node --check "${filePath}"`, {
+      execFileSync('node', ['--check', filePath], {
         stdio: ['ignore', 'pipe', 'pipe'],
         timeout: 5000
       });
@@ -79,6 +79,32 @@ function validateFileSyntax(filePath) {
   }
 
   return null;
+}
+
+/**
+ * Re-validates all tracked files, pruning deleted files from cache.
+ */
+function validateTrackedFiles(cache) {
+  const activeErrors = [];
+  const existingFiles = [];
+
+  for (const file of cache.files) {
+    if (!fs.existsSync(file)) {
+      delete cache.errors[file];
+      continue;
+    }
+    existingFiles.push(file);
+    const err = validateFileSyntax(file);
+    if (err) {
+      activeErrors.push(err);
+      cache.errors[file] = err;
+    } else {
+      delete cache.errors[file];
+    }
+  }
+
+  cache.files = existingFiles;
+  return activeErrors;
 }
 
 function runProjectLinter(cwd) {
@@ -104,7 +130,7 @@ function runProjectLinter(cwd) {
 function handlePostTool(payload) {
   const toolCall = payload.toolCall || {};
   const args = toolCall.args || {};
-  const targetFile = args.TargetFile || args.AbsolutePath || args.path;
+  const targetFile = args.TargetFile || args.AbsolutePath || args.Path || args.path || args.file_path;
 
   if (targetFile && typeof targetFile === 'string') {
     const resolved = path.resolve(targetFile);
@@ -136,17 +162,7 @@ function handlePreTool(payload) {
   // Check if command is git commit
   if (/\bgit(?:\.exe)?\s+commit\b/i.test(commandLine)) {
     const cache = loadCache();
-    const activeErrors = [];
-
-    for (const file of cache.files) {
-      const err = validateFileSyntax(file);
-      if (err) {
-        activeErrors.push(err);
-        cache.errors[file] = err;
-      } else {
-        delete cache.errors[file];
-      }
-    }
+    const activeErrors = validateTrackedFiles(cache);
     saveCache(cache);
 
     // Optional project-wide linter
@@ -167,19 +183,9 @@ function handlePreTool(payload) {
   process.stdout.write(JSON.stringify({ decision: 'allow' }));
 }
 
-function handleStop(payload) {
+function handleStop(_payload) {
   const cache = loadCache();
-  const activeErrors = [];
-
-  for (const file of cache.files) {
-    const err = validateFileSyntax(file);
-    if (err) {
-      activeErrors.push(err);
-      cache.errors[file] = err;
-    } else {
-      delete cache.errors[file];
-    }
-  }
+  const activeErrors = validateTrackedFiles(cache);
   saveCache(cache);
 
   if (activeErrors.length > 0) {
@@ -227,4 +233,8 @@ function main() {
   });
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { validateFileSyntax, validateTrackedFiles };

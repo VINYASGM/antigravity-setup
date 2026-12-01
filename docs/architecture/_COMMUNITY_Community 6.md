@@ -1,24 +1,28 @@
 ---
 type: community
-cohesion: 0.33
-members: 9
+cohesion: 0.28
+members: 13
 ---
 
 # Community 6
 
-**Cohesion:** 0.33 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.28 - loosely connected
+**Members:** 13 nodes
 
 ## Members
-- [[PROTECTED_BRANCHES]] - code - .antigravity/scripts/branch-guard.js
-- [[PROTECTED_REGEX]] - code - .antigravity/scripts/branch-guard.js
-- [[branch-guard.js]] - code - .antigravity/scripts/branch-guard.js
-- [[getCurrentGitBranch()]] - code - .antigravity/scripts/branch-guard.js
-- [[inspectCommand()]] - code - .antigravity/scripts/branch-guard.js
-- [[isProtectedBranch()]] - code - .antigravity/scripts/branch-guard.js
-- [[main()_6]] - code - .antigravity/scripts/branch-guard.js
-- [[path_7]] - code - .antigravity/scripts/branch-guard.js
-- [[{ execSync }_3]] - code - .antigravity/scripts/branch-guard.js
+- [[extractCategory()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[extractSeverity()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[fetchGithubPrComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[fs_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[getNextRemediationIndex()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[main()_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parse-coderabbit-review.js]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseJsonComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseMarkdownComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[parseReviewComments()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[path_2]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[updatePrdWithRemediations()]] - code - .antigravity/scripts/parse-coderabbit-review.js
+- [[{ execFileSync }]] - code - .antigravity/scripts/parse-coderabbit-review.js
 
 ## Live Query (requires Dataview plugin)
 

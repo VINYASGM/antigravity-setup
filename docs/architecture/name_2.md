@@ -1,17 +1,17 @@
 ---
-source_file: ".antigravity/settings.json"
+source_file: "package.json"
 type: "code"
-community: "Community 3"
-location: "L3"
+community: "Community 2"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # name
 
 ## Connections
-- [[.antigravitysettings.json]] - `contains` [EXTRACTED]
+- [[package.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,17 +1,18 @@
 ---
-source_file: ".antigravity/scripts/parse-coderabbit-review.js"
+source_file: ".antigravity/scripts/branch-guard.js"
 type: "code"
 community: "Community 0"
-location: "L16"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
   - community/Community_0
 ---
 
-# { execSync }
+# SENSITIVE_PATH_PATTERNS
 
 ## Connections
-- [[parse-coderabbit-review.js]] - `contains` [EXTRACTED]
+- [[branch-guard.js]] - `contains` [EXTRACTED]
+- [[isSensitiveFile()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

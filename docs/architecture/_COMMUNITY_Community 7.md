@@ -1,24 +1,25 @@
 ---
 type: community
-cohesion: 0.33
-members: 9
+cohesion: 0.31
+members: 10
 ---
 
 # Community 7
 
-**Cohesion:** 0.33 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.31 - loosely connected
+**Members:** 10 nodes
 
 ## Members
 - [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[fs_3]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[main()_4]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[main()_5]] - code - .antigravity/scripts/open-pr-on-goal.js
 - [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[path_4]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[{ execSync }_1]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[path_5]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ execFileSync }_1]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +27,10 @@ members: 9
 TABLE source_file, type FROM #community/Community_7
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[open-pr-on-goal.js]] - degree 12, connects to 1 community
+- [[main()_5]] - degree 6, connects to 1 community
